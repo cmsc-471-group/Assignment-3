@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- TODO: project title -->
+  <title>TODO: Project Title</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER / HOOK
+       TODO: title, subtitle, and a 1–2 sentence hook for the reader.
+       ============================================================ -->
+  <header class="hero">
+    <h1>TODO: Project Title</h1>
+    <p class="subtitle">TODO: One-line subtitle explaining what the reader will learn.</p>
+    <p class="byline">TODO: Team member names · CMSC471 · Canvas Group TODO</p>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         INTRO
+         TODO: Short framing of the complex subject. Keep text light;
+         the visuals should carry the explanation.
+         ============================================================ -->
+    <section id="intro" class="prose">
+      <p>TODO: Introduce the topic and why it matters.</p>
+    </section>
+
+    <!-- ============================================================
+         MAIN INTERACTIVE VISUALIZATION
+         TODO: Decide what the main view is and which controls it needs.
+         ============================================================ -->
+    <section id="main-viz" class="viz-section">
+      <h2>TODO: Section heading</h2>
+
+      <!-- TODO: Controls (sliders, dropdowns, buttons, toggles...) go here.
+           Wire them up in js/main.js -> setupControls(). -->
+      <div id="controls" class="controls">
+        <!-- Example placeholder; replace or remove:
+        <label>TODO <input type="range" id="todo-slider"></label>
+        -->
+      </div>
+
+      <!-- Chart is drawn into this container by js/chart.js -->
+      <div id="chart" class="chart"></div>
+
+      <!-- TODO: Legend (if needed by your encoding) -->
+      <div id="legend" class="legend"></div>
+
+      <!-- Annotation / explanatory text linked to the chart -->
+      <div id="annotation" class="annotation">
+        <p>TODO: Annotation text that updates with interaction.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ADDITIONAL VIEWS / STORY STEPS
+         TODO: Add more sections (linked views, step-by-step story,
+         animations, etc.) as your design requires. Duplicate the
+         pattern above or remove this block.
+         ============================================================ -->
+    <section id="more" class="viz-section">
+      <h2>TODO: Additional view or story step</h2>
+      <div id="chart-2" class="chart"></div>
+    </section>
+
+    <!-- ============================================================
+         TAKEAWAYS
+         ============================================================ -->
+    <section id="conclusion" class="prose">
+      <h2>TODO: Takeaways</h2>
+      <p>TODO: What should the reader walk away understanding?</p>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       SOURCES & ACKNOWLEDGEMENTS (required on the visualization itself)
+       ============================================================ -->
+  <footer id="sources">
+    <h2>Data sources</h2>
+    <ul>
+      <li>TODO: Dataset name, publisher, URL, date accessed</li>
+    </ul>
+    <h2>Acknowledgements &amp; inspiration</h2>
+    <ul>
+      <li>TODO: Example visualizations / explorables that inspired this work</li>
+      <li>TODO: Libraries used (e.g. visualization toolkit)</li>
+    </ul>
+    <p class="team">TODO: Team member names · Canvas Group TODO</p>
+  </footer>
+
+  <!-- Shared tooltip element used by js/tooltip.js -->
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <!-- TODO: Pick your visualization library. D3 v7 is loaded as a
+       placeholder; swap for Vega-Lite / Observable Plot / etc. if your
+       group chooses differently. -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+
+  <script src="js/tooltip.js"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

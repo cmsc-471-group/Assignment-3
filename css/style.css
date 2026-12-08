@@ -1,0 +1,101 @@
+/* ==============================================================
+   Global styles
+   TODO: Choose your color palette, fonts, and overall look.
+   The variables below are neutral placeholders.
+   ============================================================== */
+
+:root {
+  /* TODO: palette */
+  --bg: #ffffff;
+  --text: #222222;
+  --muted: #666666;
+  --accent: #888888;      /* TODO: accent color */
+  --border: #dddddd;
+
+  /* TODO: typography */
+  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: var(--font-body);
+
+  --content-width: 720px; /* width for prose */
+  --viz-width: 1000px;    /* width for visualizations */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; }
+
+/* ---------- Layout ---------- */
+
+.hero,
+.prose,
+footer {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.viz-section {
+  max-width: var(--viz-width);
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.subtitle { font-size: 1.25rem; color: var(--muted); }
+.byline   { font-size: 0.9rem; color: var(--muted); }
+
+/* ---------- Controls ---------- */
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Chart ---------- */
+
+.chart { width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; }
+
+.axis text  { font-size: 12px; fill: var(--muted); }
+.axis-label { font-size: 13px; fill: var(--text); }
+
+/* TODO: styles for your marks (e.g. .dot, .bar, .line, .node) */
+
+/* ---------- Legend & annotation ---------- */
+
+.legend { margin-top: 0.5rem; font-size: 0.85rem; }
+
+.annotation {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: #f7f7f7;
+}
+
+/* ---------- Tooltip ---------- */
+
+.tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+/* ---------- Footer ---------- */
+
+footer { border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+footer h2 { font-size: 1rem; color: var(--text); }
