@@ -9,11 +9,10 @@ TODO
 
 ## Team
 
-- TODO: Name
-- TODO: Name
-- TODO: Name
+- Tong Zhan
+- Mihail Gjoni
 
-**Canvas Group:** TODO
+**Canvas Group:** 8
 
 ## Visualization problem (1–2 paragraphs)
 

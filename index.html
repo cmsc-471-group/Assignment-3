@@ -3,105 +3,174 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- TODO: project title -->
-  <title>TODO: Project Title</title>
+  <title>Congressional Gerrymandering Explorer (2022 vs. 2024)</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- ============================================================
-       HEADER / HOOK
-       TODO: title, subtitle, and a 1–2 sentence hook for the reader.
-       ============================================================ -->
   <header class="hero">
-    <h1>TODO: Project Title</h1>
-    <p class="subtitle">TODO: One-line subtitle explaining what the reader will learn.</p>
-    <p class="byline">TODO: Team member names · CMSC471 · Canvas Group TODO</p>
+    <h1>Congressional Gerrymandering Explorer</h1>
+    <p class="subtitle">We mapped all 435 House districts from the 2022 and 2024 elections.</p>
+    <p class="byline">Tong Zhan &amp; Mihail Gjoni</p>
   </header>
 
   <main>
 
-    <!-- ============================================================
-         INTRO
-         TODO: Short framing of the complex subject. Keep text light;
-         the visuals should carry the explanation.
-         ============================================================ -->
     <section id="intro" class="prose">
-      <p>TODO: Introduce the topic and why it matters.</p>
+      <p>
+        Winning 55% of the vote in a state doesn't guarantee 55% of the seats, because district borders can pack or
+        split voters. We pulled 2022/2024 election returns and Census district maps to look at partisan margins, shape
+        compactness, and Efficiency Gaps across all 435 districts (with a closer look at AL, GA, LA, NY, and NC after
+        their court-ordered redraws).
+      </p>
     </section>
 
-    <!-- ============================================================
-         MAIN INTERACTIVE VISUALIZATION
-         TODO: Decide what the main view is and which controls it needs.
-         ============================================================ -->
     <section id="main-viz" class="viz-section">
-      <h2>TODO: Section heading</h2>
+      <h2>District Map: 2022 vs. 2024</h2>
 
-      <!-- TODO: Controls (sliders, dropdowns, buttons, toggles...) go here.
-           Wire them up in js/main.js -> setupControls(). -->
       <div id="controls" class="controls">
-        <!-- Example placeholder; replace or remove:
-        <label>TODO <input type="range" id="todo-slider"></label>
-        -->
+        <div class="control-group">
+          <span class="control-label">View Mode</span>
+          <div class="btn-group" role="group" aria-label="View Mode">
+            <button type="button" id="btn-2022" class="year-btn active" data-mode="2022">2022 (118th)</button>
+            <button type="button" id="btn-2024" class="year-btn" data-mode="2024">2024 (119th)</button>
+            <button type="button" id="btn-compare" class="year-btn" data-mode="compare">Compare Side-by-Side</button>
+          </div>
+        </div>
+
+        <label class="control-group">
+          <span class="control-label">State</span>
+          <select id="state-select">
+            <option value="ALL">All States (435 Districts)</option>
+          </select>
+        </label>
+
+        <label class="control-group">
+          <span class="control-label">Color By</span>
+          <select id="metric-select">
+            <option value="margin_pct">Partisan Margin (D vs. R)</option>
+            <option value="polsby_popper">Shape Compactness (Polsby-Popper)</option>
+          </select>
+        </label>
+
+        <label class="control-checkbox">
+          <input type="checkbox" id="redrawn-toggle" />
+          <span>Highlight 5 redrawn states (AL, GA, LA, NY, NC)</span>
+        </label>
       </div>
 
-      <!-- Chart is drawn into this container by js/chart.js -->
-      <div id="chart" class="chart"></div>
+      <div id="map-grid" class="map-grid">
+        <div class="map-panel">
+          <div id="map-title-left" class="map-panel-title" hidden>2022 (118th Congress)</div>
+          <div class="map-wrap">
+            <div id="chart" class="chart"></div>
+            <div class="zoom-controls" aria-label="Map zoom controls">
+              <button type="button" class="zoom-btn" data-zoom="in" title="Zoom in">+</button>
+              <button type="button" class="zoom-btn" data-zoom="out" title="Zoom out">&minus;</button>
+              <button type="button" class="zoom-btn" data-zoom="reset" title="Reset zoom">Reset</button>
+            </div>
+          </div>
+        </div>
+        <div id="map-panel-right" class="map-panel" hidden>
+          <div class="map-panel-title">2024 (119th Congress)</div>
+          <div class="map-wrap">
+            <div id="chart-compare" class="chart"></div>
+          </div>
+        </div>
+      </div>
 
-      <!-- TODO: Legend (if needed by your encoding) -->
       <div id="legend" class="legend"></div>
 
-      <!-- Annotation / explanatory text linked to the chart -->
       <div id="annotation" class="annotation">
-        <p>TODO: Annotation text that updates with interaction.</p>
+        <p>Loading district boundaries and election results...</p>
       </div>
     </section>
 
-    <!-- ============================================================
-         ADDITIONAL VIEWS / STORY STEPS
-         TODO: Add more sections (linked views, step-by-step story,
-         animations, etc.) as your design requires. Duplicate the
-         pattern above or remove this block.
-         ============================================================ -->
     <section id="more" class="viz-section">
-      <h2>TODO: Additional view or story step</h2>
+      <h2>How Redrawn Borders Shifted Votes &amp; Seats (2022 &rarr; 2024)</h2>
+      <div id="story-steps" class="story-steps" role="tablist" aria-label="Redistricting story steps">
+        <button type="button" class="story-step active" data-step="baseline">
+          <span class="step-num">1</span>
+          <span class="step-text">
+            <strong>2022 Baseline</strong>
+            <small>67 districts across AL, GA, LA, NY, NC before redraws</small>
+          </span>
+        </button>
+        <button type="button" class="story-step" data-step="trails">
+          <span class="step-num">2</span>
+          <span class="step-text">
+            <strong>2024 After Redraw</strong>
+            <small>2024 bars vs. 2022 ghost outlines (flipped seats outlined)</small>
+          </span>
+        </button>
+        <button type="button" class="story-step" data-step="seatgap">
+          <span class="step-num">3</span>
+          <span class="step-text">
+            <strong>Seat vs. Vote Gap</strong>
+            <small>Actual seats won vs. proportional popular vote</small>
+          </span>
+        </button>
+      </div>
       <div id="chart-2" class="chart"></div>
+      <div id="chart2-note" class="annotation story-caption" style="margin-top:0.75rem;">
+        <p>Step 1: Before court-ordered redraws, the 5 states held 28 Democratic and 39 Republican seats.</p>
+        <div class="story-nav">
+          <button type="button" id="story-prev" class="story-nav-btn" disabled>&larr; Prev</button>
+          <button type="button" id="story-next" class="story-nav-btn">Next Step &rarr;</button>
+        </div>
+      </div>
     </section>
 
-    <!-- ============================================================
-         TAKEAWAYS
-         ============================================================ -->
     <section id="conclusion" class="prose">
-      <h2>TODO: Takeaways</h2>
-      <p>TODO: What should the reader walk away understanding?</p>
+      <h2>Key Takeaways</h2>
+      <p>TODO: Summarize key findings from the 2022 vs. 2024 comparison.</p>
+    </section>
+
+    <section id="ai-usage" class="prose">
+      <h2>AI Usage</h2>
+      <p>
+        No data in this project is AI-generated; all boundary polygons and vote counts come from official
+        <code>.gov</code> files. Here is where AI tools were used during planning and setup:
+      </p>
+      <ul>
+        <li>
+          <strong>Tong Zhan (Gemini):</strong> Used during planning to compare <code>.gov</code> datasets and
+          pick visual encodings; used in <code>scripts/preprocess.py</code> to write the Python parser for
+          <code>federalelections2022.xlsx</code>, <code>statistics2024.pdf</code>, and Census shapefiles; used in
+          <code>index.html</code>, <code>css/style.css</code>, <code>js/main.js</code>, and <code>js/chart.js</code> to
+          build the D3 district map, Compare Side-by-Side view, and <code>#chart-2</code> charts; and used to check
+          <code>README.md</code> formatting. We tested the outputs in the browser and checked the seat/vote counts
+          against the raw <code>.gov</code> files.
+        </li>
+        <li>
+          <strong>Mihail Gjoni:</strong> TODO &mdash; list any AI tools used and which files/tasks they assisted with
+          (or state none if not used).
+        </li>
+      </ul>
     </section>
 
   </main>
 
-  <!-- ============================================================
-       SOURCES & ACKNOWLEDGEMENTS (required on the visualization itself)
-       ============================================================ -->
   <footer id="sources">
     <h2>Data sources</h2>
     <ul>
-      <li>TODO: Dataset name, publisher, URL, date accessed</li>
+      <li>Federal Election Commission (FEC), <em>Federal Elections 2022</em> (<a href="https://www.fec.gov/documents/5676/federalelections2022.xlsx" target="_blank" rel="noopener">federalelections2022.xlsx</a>).</li>
+      <li>Office of the Clerk, U.S. House of Representatives, <em>Statistics of the Presidential and Congressional Election of November 5, 2024</em> (<a href="https://clerk.house.gov/member_info/electionInfo/2024/statistics2024.pdf" target="_blank" rel="noopener">statistics2024.pdf</a>).</li>
+      <li>U.S. Census Bureau, Cartographic Boundary Shapefiles for 118th &amp; 119th Congressional Districts (<a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html" target="_blank" rel="noopener">TIGER/Line</a>).</li>
     </ul>
     <h2>Acknowledgements &amp; inspiration</h2>
     <ul>
-      <li>TODO: Example visualizations / explorables that inspired this work</li>
-      <li>TODO: Libraries used (e.g. visualization toolkit)</li>
+      <li>Built with <a href="https://d3js.org/" target="_blank" rel="noopener">D3.js v7</a>.</li>
+      <li>FiveThirtyEight, <a href="https://projects.fivethirtyeight.com/redistricting-maps/" target="_blank" rel="noopener">The Atlas of Redistricting</a> (district-by-district partisan margins and redistricting comparisons).</li>
+      <li>The New York Times, <a href="https://www.nytimes.com/interactive/2024/11/05/us/elections/results-house.html" target="_blank" rel="noopener">U.S. House Election Results &amp; Shift Maps</a> (choropleth zoom, margin tiers, and shift comparisons).</li>
+      <li>Princeton Gerrymandering Project, <a href="https://gerrymander.princeton.edu/" target="_blank" rel="noopener">Redistricting Report Card</a> (Efficiency Gap, seat-vote disproportionality, and compactness metrics).</li>
     </ul>
-    <p class="team">TODO: Team member names · Canvas Group TODO</p>
+    <p class="team">Tong Zhan &amp; Mihail Gjoni &middot; CMSC471 &middot; Canvas Group 8</p>
   </footer>
 
-  <!-- Shared tooltip element used by js/tooltip.js -->
   <div id="tooltip" class="tooltip" hidden></div>
 
-  <!-- TODO: Pick your visualization library. D3 v7 is loaded as a
-       placeholder; swap for Vega-Lite / Observable Plot / etc. if your
-       group chooses differently. -->
   <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
-
   <script src="js/tooltip.js"></script>
   <script src="js/chart.js"></script>
   <script src="js/main.js"></script>

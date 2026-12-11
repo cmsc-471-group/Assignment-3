@@ -1,0 +1,436 @@
+geoid,state_fips,state_abbr,state_name,district,namelsad,winner_party,winner_name,dem_votes,rep_votes,other_votes,total_votes,margin_pct,polsby_popper,wasted_dem,wasted_rep,unopposed,aland_km2
+0101,01,AL,Alabama,01,Congressional District 1,R,Barry Moore,71235,258619,0,329854,-0.5681,0.1237,71235.0,93692.0,False,18753.46
+0102,01,AL,Alabama,02,Congressional District 2,D,Shomari Figures,158260,131414,0,289674,0.0927,0.1719,13423.0,131414.0,False,24514.32
+0103,01,AL,Alabama,03,Congressional District 3,R,Mike Rogers,0,249008,0,249008,-1.0,0.3914,0.0,0.0,False,17327.58
+0104,01,AL,Alabama,04,Congressional District 4,R,Robert B. Aderholt,0,277872,0,277872,-1.0,0.2255,0.0,0.0,False,22351.89
+0105,01,AL,Alabama,05,Congressional District 5,R,Dale W. Strong,0,262410,0,262410,-1.0,0.4508,0.0,0.0,False,10105.55
+0106,01,AL,Alabama,06,Congressional District 6,R,Gary J. Palmer,102884,243741,0,346625,-0.4064,0.2473,102884.0,70428.5,False,11521.57
+0107,01,AL,Alabama,07,Congressional District 7,D,Terri A. Sewell,186908,106312,0,293220,0.2749,0.2441,40298.0,106312.0,False,26611.19
+0200,02,AK,Alaska,00,Congressional District (at Large),R,Nick Begich,156245,159550,13760,329555,-0.0105,0.0245,156245.0,1652.5,False,1479508.97
+0401,04,AZ,Arizona,01,Congressional District 1,R,David Schweikert,208966,225538,0,434504,-0.0381,0.4306,208966.0,8286.0,False,4137.52
+0402,04,AZ,Arizona,02,Congressional District 2,R,Elijah Crane,184985,221413,33,406431,-0.0896,0.3284,184985.0,18214.0,False,151135.5
+0403,04,AZ,Arizona,03,Congressional District 3,D,Yassamin Ansari,143336,53705,5024,202065,0.4549,0.4255,44815.5,53705.0,False,533.2
+0404,04,AZ,Arizona,04,Congressional District 4,D,Greg Stanton,176428,152052,6065,334545,0.0742,0.2469,12188.0,152052.0,False,463.21
+0405,04,AZ,Arizona,05,Congressional District 5,R,Andy Biggs,167680,255628,0,423308,-0.2078,0.3383,167680.0,43974.0,False,1049.67
+0406,04,AZ,Arizona,06,Congressional District 6,R,Juan Ciscomani,204774,215596,10850,431220,-0.0257,0.2451,204774.0,5411.0,False,35461.79
+0407,04,AZ,Arizona,07,Congressional District 7,D,Raúl M. Grijalva,171954,99057,0,271011,0.269,0.1873,36448.5,99057.0,False,39931.54
+0408,04,AZ,Arizona,08,Congressional District 8,R,Abraham “Abe” Hamadeh,160344,208269,0,368613,-0.13,0.35,160344.0,23962.5,False,1489.99
+0409,04,AZ,Arizona,09,Congressional District 9,R,Paul A. Gosar,132640,249583,0,382223,-0.306,0.1966,132640.0,58471.5,False,60163.69
+0501,05,AR,Arkansas,01,Congressional District 1,R,Eric A. “Rick” Crawford,64113,194711,8353,267177,-0.5046,0.1327,64113.0,65299.0,False,51408.9
+0502,05,AR,Arkansas,02,Congressional District 2,R,J. French Hill,125777,180509,0,306286,-0.1787,0.304,125777.0,27366.0,False,13730.93
+0503,05,AR,Arkansas,03,Congressional District 3,R,Steve Womack,95652,192101,13331,301084,-0.3352,0.4413,95652.0,48224.5,False,10786.55
+0504,05,AR,Arkansas,04,Congressional District 4,R,Bruce Westerman,73207,197046,0,270253,-0.4582,0.2843,73207.0,61919.5,False,58732.14
+0601,06,CA,California,01,Congressional District 1,R,Doug LaMalfa,110636,208592,0,319228,-0.3069,0.2542,110636.0,48978.0,False,68358.62
+0602,06,CA,California,02,Congressional District 2,D,Jared Huffman,272883,106734,0,379617,0.4377,0.1876,83074.5,106734.0,False,33769.65
+0603,06,CA,California,03,Congressional District 3,R,Kevin Kiley,188067,234246,0,422313,-0.1093,0.1538,188067.0,23089.5,False,56116.6
+0604,06,CA,California,04,Congressional District 4,D,Mike Thompson,227730,114950,0,342680,0.3291,0.2362,56390.0,114950.0,False,9790.27
+0605,06,CA,California,05,Congressional District 5,R,Tom McClintock,140919,227643,0,368562,-0.2353,0.2093,140919.0,43362.0,False,25401.89
+0606,06,CA,California,06,Congressional District 6,D,Ami Bera,165408,121664,0,287072,0.1524,0.393,21872.0,121664.0,False,651.43
+0607,06,CA,California,07,Congressional District 7,D,Doris O. Matsui,197429,98341,0,295770,0.335,0.2985,49544.0,98341.0,False,1762.37
+0608,06,CA,California,08,Congressional District 8,D,John Garamendi,201962,71068,0,273030,0.4794,0.2299,65447.0,71068.0,False,1246.25
+0609,06,CA,California,09,Congressional District 9,D,Josh Harder,130183,121174,0,251357,0.0358,0.3481,4504.5,121174.0,False,3488.34
+0610,06,CA,California,10,Congressional District 10,D,Mark DeSaulnier,242325,122219,0,364544,0.3295,0.3174,60053.0,122219.0,False,1391.89
+0611,06,CA,California,11,Congressional District 11,D,Nancy Pelosi,274796,64315,0,339111,0.6207,0.4324,105240.5,64315.0,False,107.15
+0612,06,CA,California,12,Congressional District 12,D,Lateefah Simon,283025,0,0,283025,1.0,0.4547,0.0,0.0,False,239.98
+0613,06,CA,California,13,Congressional District 13,D,Adam Gray,105554,105367,0,210921,0.0009,0.2762,93.5,105367.0,False,16297.75
+0614,06,CA,California,14,Congressional District 14,D,Eric Swalwell,187263,89125,0,276388,0.3551,0.3656,49069.0,89125.0,False,1503.39
+0615,06,CA,California,15,Congressional District 15,D,Kevin Mullin,211648,77896,0,289544,0.4619,0.259,66876.0,77896.0,False,301.07
+0616,06,CA,California,16,Congressional District 16,D,Sam Liccardo,308476,0,0,308476,1.0,0.186,0.0,0.0,False,1370.28
+0617,06,CA,California,17,Congressional District 17,D,Ro Khanna,172462,82415,0,254877,0.3533,0.3125,45023.5,82415.0,False,464.45
+0618,06,CA,California,18,Congressional District 18,D,Zoe Lofgren,147674,80832,0,228506,0.2925,0.2235,33421.0,80832.0,False,11843.79
+0619,06,CA,California,19,Congressional District 19,D,Jimmy Panetta,252458,111862,0,364320,0.3859,0.0959,70298.0,111862.0,False,7294.86
+0620,06,CA,California,20,Congressional District 20,R,Vince Fong,0,288788,0,288788,-1.0,0.1123,0.0,0.0,False,25052.46
+0621,06,CA,California,21,Congressional District 21,D,Jim Costa,102798,92733,0,195531,0.0515,0.2327,5032.5,92733.0,False,2308.48
+0622,06,CA,California,22,Congressional District 22,R,David G. Valadao,78023,89484,0,167507,-0.0684,0.3402,78023.0,5730.5,False,11170.8
+0623,06,CA,California,23,Congressional District 23,R,Jay Obernolte,105563,159286,0,264849,-0.2028,0.4692,105563.0,26861.5,False,46533.43
+0624,06,CA,California,24,Congressional District 24,D,Salud O. Carbajal,214724,127755,0,342479,0.2539,0.1847,43484.5,127755.0,False,12655.03
+0625,06,CA,California,25,Congressional District 25,D,Raul Ruiz,137837,107194,0,245031,0.1251,0.1853,15321.5,107194.0,False,30965.57
+0626,06,CA,California,26,Congressional District 26,D,Julia Brownley,187393,146913,0,334306,0.1211,0.3534,20240.0,146913.0,False,4441.53
+0627,06,CA,California,27,Congressional District 27,D,George Whitesides,154040,146050,0,300090,0.0266,0.4317,3995.0,146050.0,False,3926.71
+0628,06,CA,California,28,Congressional District 28,D,Judy Chu,204489,110455,0,314944,0.2986,0.1719,47017.0,110455.0,False,2040.52
+0629,06,CA,California,29,Congressional District 29,D,Luz Maria Rivas,146312,63374,0,209686,0.3955,0.2326,41469.0,63374.0,False,334.03
+0630,06,CA,California,30,Congressional District 30,D,Laura Friedman,213100,98559,0,311659,0.3675,0.2168,57270.5,98559.0,False,464.38
+0631,06,CA,California,31,Congressional District 31,D,Gil Cisneros,148095,99856,0,247951,0.1946,0.1537,24119.5,99856.0,False,537.87
+0632,06,CA,California,32,Congressional District 32,D,Brad Sherman,212934,108711,0,321645,0.324,0.2087,52111.5,108711.0,False,767.25
+0633,06,CA,California,33,Congressional District 33,D,Pete Aguilar,137197,96078,0,233275,0.1763,0.2309,20559.5,96078.0,False,490.0
+0634,06,CA,California,34,Congressional District 34,D,Jimmy Gomez,189414,0,0,189414,1.0,0.2553,0.0,0.0,False,128.66
+0635,06,CA,California,35,Congressional District 35,D,Norma J. Torres,136413,97142,0,233555,0.1681,0.2973,19635.5,97142.0,False,459.01
+0636,06,CA,California,36,Congressional District 36,D,Ted Lieu,246002,111985,0,357987,0.3744,0.1443,67008.5,111985.0,False,251.52
+0637,06,CA,California,37,Congressional District 37,D,Sydney Kamlager-Dove,160364,0,44450,204814,1.0,0.3498,0.0,0.0,False,136.66
+0638,06,CA,California,38,Congressional District 38,D,Linda T. Sánchez,165110,110818,0,275928,0.1968,0.2021,27146.0,110818.0,False,386.77
+0639,06,CA,California,39,Congressional District 39,D,Mark Takano,130191,99469,0,229660,0.1338,0.2457,15361.0,99469.0,False,735.86
+0640,06,CA,California,40,Congressional District 40,R,Young Kim,171637,211998,0,383635,-0.1052,0.1918,171637.0,20180.5,False,1013.15
+0641,06,CA,California,41,Congressional District 41,R,Ken Calvert,171229,183216,0,354445,-0.0338,0.0805,171229.0,5993.5,False,3437.35
+0642,06,CA,California,42,Congressional District 42,D,Robert Garcia,159153,74410,0,233563,0.3628,0.0773,42371.5,74410.0,False,549.84
+0643,06,CA,California,43,Congressional District 43,D,Maxine Waters,160080,53152,0,213232,0.5015,0.2427,53464.0,53152.0,False,186.94
+0644,06,CA,California,44,Congressional District 44,D,Nanette Diaz Barragán,164765,66087,0,230852,0.4275,0.2017,49339.0,66087.0,False,236.04
+0645,06,CA,California,45,Congressional District 45,D,Derek Tran,158264,157611,0,315875,0.0021,0.1066,326.5,157611.0,False,268.38
+0646,06,CA,California,46,Congressional District 46,D,J. Luis Correa,134013,77279,0,211292,0.2685,0.2128,28367.0,77279.0,False,193.68
+0647,06,CA,California,47,Congressional District 47,D,Dave Min,181721,171554,0,353275,0.0288,0.2173,5083.5,171554.0,False,448.29
+0648,06,CA,California,48,Congressional District 48,R,Darrell Issa,146665,213625,0,360290,-0.1859,0.2708,146665.0,33480.0,False,9362.01
+0649,06,CA,California,49,Congressional District 49,D,Mike Levin,197397,180950,0,378347,0.0435,0.2732,8223.5,180950.0,False,1284.48
+0650,06,CA,California,50,Congressional District 50,D,Scott H. Peters,231836,128859,0,360695,0.2855,0.1137,51488.5,128859.0,False,664.41
+0651,06,CA,California,51,Congressional District 51,D,Sara Jacobs,198835,128749,0,327584,0.2139,0.1814,35043.0,128749.0,False,491.91
+0652,06,CA,California,52,Congressional District 52,D,Juan Vargas,172217,87501,0,259718,0.3262,0.3346,42358.0,87501.0,False,350.39
+0801,08,CO,Colorado,01,Congressional District 1,D,Diana DeGette,264694,74598,6443,345735,0.5603,0.1156,95048.0,74598.0,False,398.6
+0802,08,CO,Colorado,02,Congressional District 2,D,Joe Neguse,284994,120633,11281,416908,0.4052,0.4022,82180.5,120633.0,False,29642.6
+0803,08,CO,Colorado,03,Congressional District 3,R,Jeff Hurd,182147,201951,13455,397553,-0.0516,0.3249,182147.0,9902.0,False,129370.97
+0804,08,CO,Colorado,04,Congressional District 4,R,Lauren Boebert,188249,240213,19345,447807,-0.1213,0.3177,188249.0,25982.0,False,83237.06
+0805,08,CO,Colorado,05,Congressional District 5,R,Jeff Crank,147972,197924,16189,362085,-0.1444,0.5695,147972.0,24976.0,False,3811.94
+0806,08,CO,Colorado,06,Congressional District 6,D,Jason Crow,202686,132174,8861,343721,0.2106,0.1209,35256.0,132174.0,False,794.28
+0807,08,CO,Colorado,07,Congressional District 7,D,Brittany Pettersen,235688,175273,15005,425966,0.147,0.2946,30207.5,175273.0,False,18547.45
+0808,08,CO,Colorado,08,Congressional District 8,R,Gabe Evans,160871,163320,9425,333616,-0.0076,0.2694,160871.0,1224.5,False,2616.08
+0901,09,CT,Connecticut,01,Congressional District 1,D,John B. Larson,208649,115065,6768,330482,0.2891,0.1805,46792.0,115065.0,False,1700.16
+0902,09,CT,Connecticut,02,Congressional District 2,D,Joe Courtney,218162,157878,7,376047,0.1603,0.4181,30142.0,157878.0,False,5234.75
+0903,09,CT,Connecticut,03,Congressional District 3,D,Rosa L. DeLauro,193684,135113,126,328923,0.1781,0.2901,29285.5,135113.0,False,1227.48
+0904,09,CT,Connecticut,04,Congressional District 4,D,James A. Himes,200791,122793,5273,328857,0.241,0.3019,38999.0,122793.0,False,1152.16
+0905,09,CT,Connecticut,05,Congressional District 5,D,Jahana Hayes,180268,157258,79,337605,0.0682,0.2465,11505.0,157258.0,False,3227.45
+1000,10,DE,Delaware,00,Congressional District (at Large),D,Sarah McBride,287830,209606,0,497436,0.1573,0.353,39112.0,209606.0,False,5046.69
+1201,12,FL,Florida,01,Congressional District 1,R,Matt Gaetz,140980,274108,0,415088,-0.3207,0.5107,140980.0,66564.0,False,8281.85
+1202,12,FL,Florida,02,Congressional District 2,R,Neal P. Dunn,154323,247957,0,402280,-0.2328,0.2833,154323.0,46817.0,False,25521.31
+1203,12,FL,Florida,03,Congressional District 3,R,Kat Cammack,150283,241174,0,391457,-0.2322,0.5419,150283.0,45445.5,False,18963.66
+1204,12,FL,Florida,04,Congressional District 4,R,Aaron Bean,165912,222364,73,388349,-0.1454,0.4255,165912.0,28226.0,False,4615.36
+1205,12,FL,Florida,05,Congressional District 5,R,John H. Rutherford,156570,267471,23,424064,-0.2615,0.5355,156570.0,55450.5,False,1533.33
+1206,12,FL,Florida,06,Congressional District 6,R,Michael Waltz,143050,284414,10,427474,-0.3307,0.561,143050.0,70682.0,False,8832.15
+1207,12,FL,Florida,07,Congressional District 7,R,Cory Mills,179917,233937,0,413854,-0.1305,0.4955,179917.0,27010.0,False,2161.28
+1208,12,FL,Florida,08,Congressional District 8,R,Mike Haridopolos,170096,280352,0,450448,-0.2448,0.4119,170096.0,55128.0,False,4247.63
+1209,12,FL,Florida,09,Congressional District 9,D,Darren Soto,178785,138076,7412,324273,0.1285,0.5469,20354.5,138076.0,False,4274.56
+1210,12,FL,Florida,10,Congressional District 10,D,Maxwell Frost,181455,109460,0,290915,0.2475,0.3949,35997.5,109460.0,False,665.07
+1211,12,FL,Florida,11,Congressional District 11,R,Daniel Webster,176726,269277,0,446003,-0.2075,0.4213,176726.0,46275.5,False,4144.21
+1212,12,FL,Florida,12,Congressional District 12,R,Gus M. Bilirakis,124949,306487,0,431436,-0.4208,0.424,124949.0,90769.0,False,4275.21
+1213,12,FL,Florida,13,Congressional District 13,R,Anna Paulina Luna,185930,225636,27,411593,-0.0965,0.2939,185930.0,19853.0,False,589.75
+1214,12,FL,Florida,14,Congressional District 14,D,Kathy Castor,199423,145643,5119,350185,0.1559,0.1287,26890.0,145643.0,False,696.99
+1215,12,FL,Florida,15,Congressional District 15,R,Laurel M. Lee,152361,195334,0,347695,-0.1236,0.6094,152361.0,21486.5,False,1694.62
+1216,12,FL,Florida,16,Congressional District 16,R,Vern Buchanan,168625,247516,0,416141,-0.1896,0.4888,168625.0,39445.5,False,2990.09
+1217,12,FL,Florida,17,Congressional District 17,R,W. Gregory Steube,164566,291347,8,455921,-0.2781,0.2919,164566.0,63390.5,False,3764.95
+1218,12,FL,Florida,18,Congressional District 18,R,Scott Franklin,119637,225170,0,344807,-0.3061,0.4702,119637.0,52766.5,False,16704.38
+1219,12,FL,Florida,19,Congressional District 19,R,Byron Donalds,140038,275708,0,415746,-0.3263,0.1258,140038.0,67835.0,False,1759.64
+1220,12,FL,Florida,20,Congressional District 20,D,Sheila Cherfilus-McCormick,0,0,0,0,1.0,0.2866,0.0,0.0,True,5572.78
+1221,12,FL,Florida,21,Congressional District 21,R,Brian J. Mast,171312,277435,19,448766,-0.2365,0.4842,171312.0,53061.5,False,3901.27
+1222,12,FL,Florida,22,Congressional District 22,D,Lois Frankel,201608,165248,0,366856,0.0991,0.4116,18180.0,165248.0,False,649.43
+1223,12,FL,Florida,23,Congressional District 23,D,Jared Moskowitz,196311,178006,0,374317,0.0489,0.2349,9152.5,178006.0,False,427.46
+1224,12,FL,Florida,24,Congressional District 24,D,Frederica S. Wilson,194874,90692,22,285588,0.3648,0.4843,52091.0,90692.0,False,257.98
+1225,12,FL,Florida,25,Congressional District 25,D,Debbie Wasserman Schultz,186942,156208,41,343191,0.0896,0.4204,15367.0,156208.0,False,514.78
+1226,12,FL,Florida,26,Congressional District 26,R,Mario Diaz-Balart,89072,217199,0,306271,-0.4183,0.3378,89072.0,64063.5,False,5958.66
+1227,12,FL,Florida,27,Congressional District 27,R,Maria Elvira Salazar,130708,199159,0,329867,-0.2075,0.3514,130708.0,34225.5,False,308.81
+1228,12,FL,Florida,28,Congressional District 28,R,Carlos A. Gimenez,115280,210057,0,325337,-0.2913,0.1328,115280.0,47388.5,False,5658.15
+1301,13,GA,Georgia,01,Congressional District 1,R,Earl L. “Buddy” Carter,135281,220576,0,355857,-0.2397,0.3103,135281.0,42647.5,False,19062.57
+1302,13,GA,Georgia,02,Congressional District 2,D,"Sanford D. Bishop, Jr.",176028,136473,0,312501,0.1266,0.3192,19777.5,136473.0,False,25778.63
+1303,13,GA,Georgia,03,Congressional District 3,R,Brian Jack,138749,273036,0,411785,-0.3261,0.3105,138749.0,67143.5,False,10790.46
+1304,13,GA,Georgia,04,Congressional District 4,D,"Henry C. “Hank” Johnson, Jr.",229290,74071,0,303361,0.5117,0.2418,77609.5,74071.0,False,697.81
+1305,13,GA,Georgia,05,Congressional District 5,D,Nikema Williams,294470,49221,0,343691,0.7136,0.2971,122624.5,49221.0,False,583.01
+1306,13,GA,Georgia,06,Congressional District 6,D,Lucy McBath,277027,93909,0,370936,0.4937,0.2896,91559.0,93909.0,False,1339.9
+1307,13,GA,Georgia,07,Congressional District 7,R,Richard McCormick,149535,275907,0,425442,-0.297,0.2883,149535.0,63186.0,False,2852.73
+1308,13,GA,Georgia,08,Congressional District 8,R,Austin Scott,104434,231547,0,335981,-0.3783,0.2486,104434.0,63556.5,False,28303.96
+1309,13,GA,Georgia,09,Congressional District 9,R,Andrew S. Clyde,121754,271062,0,392816,-0.3801,0.2199,121754.0,74654.0,False,8820.25
+1310,13,GA,Georgia,10,Congressional District 10,R,Mike Collins,150274,256442,0,406716,-0.261,0.2876,150274.0,53084.0,False,13480.39
+1311,13,GA,Georgia,11,Congressional District 11,R,Barry Loudermilk,131064,269849,0,400913,-0.3462,0.3519,131064.0,69392.5,False,3822.63
+1312,13,GA,Georgia,12,Congressional District 12,R,Rick W. Allen,135417,205849,0,341266,-0.2064,0.3962,135417.0,35216.0,False,24949.22
+1313,13,GA,Georgia,13,Congressional District 13,D,David Scott,256902,100730,0,357632,0.4367,0.1698,78086.0,100730.0,False,1383.58
+1314,13,GA,Georgia,14,Congressional District 14,R,Marjorie Taylor Greene,134759,243446,0,378205,-0.2874,0.3176,134759.0,54343.5,False,7620.62
+1501,15,HI,Hawaii,01,Congressional District 1,D,Ed Case,164237,64373,22822,251432,0.4368,0.3842,49932.0,64373.0,False,526.03
+1502,15,HI,Hawaii,02,Congressional District 2,D,Jill N. Tokuda,166251,75471,29082,270804,0.3756,0.0997,45390.0,75471.0,False,16108.4
+1601,16,ID,Idaho,01,Congressional District 1,R,Russ Fulcher,118656,331049,39381,489086,-0.4723,0.2085,118656.0,106196.5,False,102045.01
+1602,16,ID,Idaho,02,Congressional District 2,R,Michael K. Simpson,126229,250119,52166,428514,-0.3292,0.3669,126229.0,61945.0,False,112005.5
+1701,17,IL,Illinois,01,Congressional District 1,D,Jonathan L. Jackson,208398,108064,45,316507,0.317,0.1455,50167.0,108064.0,False,1583.92
+1702,17,IL,Illinois,02,Congressional District 2,D,Robin L. Kelly,195777,94004,62,289843,0.3512,0.2935,50886.5,94004.0,False,10144.45
+1703,17,IL,Illinois,03,Congressional District 3,D,Delia C. Ramirez,174825,84987,96,259908,0.3458,0.0972,44919.0,84987.0,False,398.46
+1704,17,IL,Illinois,04,Congressional District 4,D,Jesús G. “Chuy” García,139343,56323,10730,206396,0.4243,0.1382,41510.0,56323.0,False,248.01
+1705,17,IL,Illinois,05,Congressional District 5,D,Mike Quigley,251025,112931,9,363965,0.3794,0.0843,69047.0,112931.0,False,401.72
+1706,17,IL,Illinois,06,Congressional District 6,D,Sean Casten,196647,166116,86,362849,0.0842,0.1839,15265.5,166116.0,False,583.31
+1707,17,IL,Illinois,07,Congressional District 7,D,Danny K. Davis,222408,44598,146,267152,0.6659,0.165,88905.0,44598.0,False,177.22
+1708,17,IL,Illinois,08,Congressional District 8,D,Raja Krishnamoorthi,172920,130153,0,303073,0.1411,0.1256,21383.5,130153.0,False,739.32
+1709,17,IL,Illinois,09,Congressional District 9,D,Janice D. Schakowsky,231722,107106,0,338828,0.3678,0.1195,62308.0,107106.0,False,434.43
+1710,17,IL,Illinois,10,Congressional District 10,D,Bradley Scott Schneider,196358,131025,238,327621,0.1996,0.3111,32666.5,131025.0,False,1321.25
+1711,17,IL,Illinois,11,Congressional District 11,D,Bill Foster,199825,159630,229,359684,0.1118,0.1648,20097.5,159630.0,False,2379.45
+1712,17,IL,Illinois,12,Congressional District 12,R,Mike Bost,94875,272754,0,367629,-0.4839,0.293,94875.0,88939.5,False,36301.17
+1713,17,IL,Illinois,13,Congressional District 13,D,Nikki Budzinski,191339,137917,244,329500,0.1623,0.1114,26711.0,137917.0,False,5864.53
+1714,17,IL,Illinois,14,Congressional District 14,D,Lauren Underwood,183446,149464,19,332929,0.1021,0.2907,16991.0,149464.0,False,5115.05
+1715,17,IL,Illinois,15,Congressional District 15,R,Mary E. Miller,0,308825,1409,310234,-1.0,0.1307,0.0,0.0,False,43389.55
+1716,17,IL,Illinois,16,Congressional District 16,R,Darin LaHood,0,310925,183,311108,-1.0,0.1039,0.0,0.0,False,23088.27
+1717,17,IL,Illinois,17,Congressional District 17,D,Eric Sorensen,170261,142567,0,312828,0.0885,0.0858,13847.0,142567.0,False,11608.12
+1801,18,IN,Indiana,01,Congressional District 1,D,Frank J. Mrvan,172467,145056,5200,322723,0.0863,0.4608,13705.5,145056.0,False,2855.12
+1802,18,IN,Indiana,02,Congressional District 2,R,Rudy Yakym III,101962,184848,7808,294618,-0.289,0.5421,101962.0,41443.0,False,11265.25
+1803,18,IN,Indiana,03,Congressional District 3,R,Marlin A. Stutzman,97871,202653,11015,311539,-0.3487,0.5369,97871.0,52391.0,False,11371.18
+1804,18,IN,Indiana,04,Congressional District 4,R,James R. Baird,100091,209794,13710,323595,-0.354,0.4229,100091.0,54851.5,False,15790.13
+1805,18,IN,Indiana,05,Congressional District 5,R,Victoria Spartz,136554,203293,19357,359204,-0.1964,0.561,136554.0,33369.5,False,5684.44
+1806,18,IN,Indiana,06,Congressional District 6,R,Jefferson Shreve,99841,201357,13711,314909,-0.337,0.4296,99841.0,50758.0,False,8501.18
+1807,18,IN,Indiana,07,Congressional District 7,D,André Carson,185987,78792,7369,272148,0.4048,0.7237,53597.5,78792.0,False,714.86
+1808,18,IN,Indiana,08,Congressional District 8,R,Mark Messmer,95311,219941,8381,323633,-0.3953,0.25,95311.0,62315.0,False,20968.75
+1809,18,IN,Indiana,09,Congressional District 9,R,Erin Houchin,113400,222884,9454,345738,-0.3256,0.374,113400.0,54742.0,False,15635.78
+1901,19,IA,Iowa,01,Congressional District 1,R,Mariannette Miller-Meeks,206156,206955,967,414078,-0.0019,0.2889,206156.0,399.5,False,28087.31
+1902,19,IA,Iowa,02,Congressional District 2,R,Ashley Hinson,169740,233340,5722,408802,-0.1578,0.4203,169740.0,31800.0,False,33417.83
+1903,19,IA,Iowa,03,Congressional District 3,R,Zachary Nunn,197962,213746,1197,412905,-0.0383,0.3547,197962.0,7892.0,False,27643.86
+1904,19,IA,Iowa,04,Congressional District 4,R,Randy Feenstra,122175,250522,1127,373824,-0.3444,0.2991,122175.0,64173.5,False,55511.35
+2001,20,KS,Kansas,01,Congressional District 1,R,Tracey Mann,93965,210493,0,304458,-0.3827,0.3583,93965.0,58264.0,False,128553.04
+2002,20,KS,Kansas,02,Congressional District 2,R,Derek Schmidt,115685,172847,14229,302761,-0.1981,0.157,115685.0,28581.0,False,39622.83
+2003,20,KS,Kansas,03,Congressional District 3,D,Sharice Davids,209871,167570,15892,393333,0.1121,0.4667,21150.5,167570.0,False,5857.46
+2004,20,KS,Kansas,04,Congressional District 4,R,Ron Estes,106632,198465,0,305097,-0.301,0.448,106632.0,45916.5,False,37720.49
+2101,21,KY,Kentucky,01,Congressional District 1,R,James Comer,85524,252729,0,338253,-0.4943,0.1104,85524.0,83602.5,False,29783.31
+2102,21,KY,Kentucky,02,Congressional District 2,R,Brett Guthrie,93029,252826,0,345855,-0.462,0.2832,93029.0,79898.5,False,18886.16
+2103,21,KY,Kentucky,03,Congressional District 3,D,Morgan McGarvey,203100,124713,51,327864,0.2391,0.4817,39193.5,124713.0,False,797.07
+2104,21,KY,Kentucky,04,Congressional District 4,R,Thomas Massie,0,278386,1131,279517,-1.0,0.1849,0.0,0.0,False,12547.21
+2105,21,KY,Kentucky,05,Congressional District 5,R,Harold Rogers,0,261407,0,261407,-1.0,0.3601,0.0,0.0,False,30429.69
+2106,21,KY,Kentucky,06,Congressional District 6,R,Andy Barr,130345,222293,0,352638,-0.2607,0.3491,130345.0,45974.0,False,9823.32
+2201,22,LA,Louisiana,01,Congressional District 1,R,Steve Scalise,85911,265028,6781,357720,-0.5104,0.0583,85911.0,89558.5,False,9460.24
+2202,22,LA,Louisiana,02,Congressional District 2,D,Troy A. Carter,216491,88693,0,305184,0.4188,0.1229,63899.0,88693.0,False,5193.59
+2203,22,LA,Louisiana,03,Congressional District 3,R,Clay Higgins,81157,239525,0,320682,-0.4938,0.1046,81157.0,79184.0,False,19749.6
+2204,22,LA,Louisiana,04,Congressional District 4,R,Mike Johnson,0,306248,0,306248,-1.0,0.1093,0.0,0.0,False,37822.42
+2205,22,LA,Louisiana,05,Congressional District 5,R,Julia Letlow,82981,236870,0,319851,-0.4811,0.0985,82981.0,76944.5,False,27082.31
+2206,22,LA,Louisiana,06,Congressional District 6,D,Cleo Fields,184296,111737,0,296033,0.2451,0.0641,36279.5,111737.0,False,12612.7
+2301,23,ME,Maine,01,Congressional District 1,D,Chellie Pingree,249798,154849,20883,425530,0.2346,0.12,47474.5,154849.0,False,8539.31
+2302,23,ME,Maine,02,Congressional District 2,D,Jared F. Golden,197151,194445,402936,794532,0.0069,0.2089,1353.0,194445.0,False,71349.09
+2401,24,MD,Maryland,01,Congressional District 1,R,Andy Harris,154985,246356,13339,414680,-0.2277,0.0966,154985.0,45685.5,False,10013.95
+2402,24,MD,Maryland,02,Congressional District 2,D,"John “Johnny O” Olszewski, Jr.",223797,152079,8918,384794,0.1908,0.2476,35859.0,152079.0,False,2100.96
+2403,24,MD,Maryland,03,Congressional District 3,D,Sarah Elfreth,236681,151186,11333,399200,0.2204,0.2918,42747.5,151186.0,False,1296.56
+2404,24,MD,Maryland,04,Congressional District 4,D,Glenn Ivey,239596,30454,920,270970,0.7745,0.2754,104571.0,30454.0,False,562.46
+2405,24,MD,Maryland,05,Congressional District 5,D,Steny H. Hoyer,283619,133985,999,418603,0.3583,0.2436,74817.0,133985.0,False,3928.53
+2406,24,MD,Maryland,06,Congressional District 6,D,April McClain Delaney,199788,175974,862,376624,0.0634,0.1395,11907.0,175974.0,False,6203.29
+2407,24,MD,Maryland,07,Congressional District 7,D,Kweisi Mfume,232849,49799,7489,290137,0.6476,0.2699,91525.0,49799.0,False,337.28
+2408,24,MD,Maryland,08,Congressional District 8,D,Jamie Raskin,292101,77821,10398,380320,0.5793,0.3893,107140.0,77821.0,False,708.2
+2501,25,MA,Massachusetts,01,Congressional District 1,D,Richard E. Neal,223325,0,161680,385005,1.0,0.3028,0.0,0.0,False,5784.38
+2502,25,MA,Massachusetts,02,Congressional District 2,D,James P. McGovern,251441,0,137896,389337,1.0,0.242,0.0,0.0,False,4620.06
+2503,25,MA,Massachusetts,03,Congressional District 3,D,Lori Trahan,264698,0,97980,362678,1.0,0.2474,0.0,0.0,False,1943.43
+2504,25,MA,Massachusetts,04,Congressional District 4,D,Jake Auchincloss,289347,0,122231,411578,1.0,0.2036,0.0,0.0,False,1740.99
+2505,25,MA,Massachusetts,05,Congressional District 5,D,Katherine M. Clark,286689,0,93012,379701,1.0,0.2145,0.0,0.0,False,568.01
+2506,25,MA,Massachusetts,06,Congressional District 6,D,Seth Moulton,321186,0,117387,438573,1.0,0.2945,0.0,0.0,False,1379.62
+2507,25,MA,Massachusetts,07,Congressional District 7,D,Ayanna Pressley,232094,0,51100,283194,1.0,0.1145,0.0,0.0,False,157.19
+2508,25,MA,Massachusetts,08,Congressional District 8,D,Stephen F. Lynch,265432,110638,21697,397767,0.4116,0.1718,77397.0,110638.0,False,759.88
+2509,25,MA,Massachusetts,09,Congressional District 9,D,William R. Keating,251931,193822,19344,465097,0.1304,0.0673,29054.5,193822.0,False,3250.84
+2601,26,MI,Michigan,01,Congressional District 1,R,Jack Bergman,180937,282264,13983,477184,-0.2188,0.0705,180937.0,50663.5,False,69722.66
+2602,26,MI,Michigan,02,Congressional District 2,R,John R. Moolenaar,135824,279167,13559,428550,-0.3454,0.4277,135824.0,71671.5,False,25135.24
+2603,26,MI,Michigan,03,Congressional District 3,D,Hillary J. Scholten,225510,183952,10827,420289,0.1015,0.408,20779.0,183952.0,False,2084.53
+2604,26,MI,Michigan,04,Congressional District 4,R,Bill Huizenga,184641,234489,6687,425817,-0.1189,0.4498,184641.0,24924.0,False,6180.21
+2605,26,MI,Michigan,05,Congressional District 5,R,Tim Walberg,134282,269215,6379,409876,-0.3344,0.3148,134282.0,67466.5,False,13553.87
+2606,26,MI,Michigan,06,Congressional District 6,D,Debbie Dingell,281162,158658,13486,453306,0.2785,0.4209,61252.0,158658.0,False,2533.3
+2607,26,MI,Michigan,07,Congressional District 7,R,Tom Barrett,209959,226722,14231,450912,-0.0384,0.5666,209959.0,8381.5,False,7163.91
+2608,26,MI,Michigan,08,Congressional District 8,D,Kristen McDonald Rivet,217490,189317,17543,424350,0.0693,0.3978,14086.5,189317.0,False,5777.78
+2609,26,MI,Michigan,09,Congressional District 9,R,Lisa C. McClain,138138,312593,17507,468238,-0.387,0.4347,138138.0,87227.5,False,12012.91
+2610,26,MI,Michigan,10,Congressional District 10,R,John James,191363,217437,16501,425301,-0.0638,0.4709,191363.0,13037.0,False,588.62
+2611,26,MI,Michigan,11,Congressional District 11,D,Haley M. Stevens,260780,177432,9713,447925,0.1902,0.422,41674.0,177432.0,False,816.24
+2612,26,MI,Michigan,12,Congressional District 12,D,Rashida Tlaib,253354,92490,17655,363499,0.4651,0.5081,80432.0,92490.0,False,494.82
+2613,26,MI,Michigan,13,Congressional District 13,D,Shri Thanedar,220788,78917,21944,321649,0.4734,0.3204,70935.5,78917.0,False,557.63
+2701,27,MN,Minnesota,01,Congressional District 1,R,Brad Finstad,156375,220929,297,377601,-0.1711,0.2988,156375.0,32277.0,False,31696.67
+2702,27,MN,Minnesota,02,Congressional District 2,D,Angie Craig,231751,175621,9947,417319,0.1378,0.4668,28065.0,175621.0,False,4474.97
+2703,27,MN,Minnesota,03,Congressional District 3,D,Kelly Morrison,240209,170427,504,411140,0.1699,0.3469,34891.0,170427.0,False,1212.39
+2704,27,MN,Minnesota,04,Congressional District 4,D,Betty McCollum,242802,117618,623,361043,0.3473,0.5724,62592.0,117618.0,False,785.26
+2705,27,MN,Minnesota,05,Congressional District 5,D,Ilhan Omar,261066,86213,3768,351047,0.5035,0.4796,87426.5,86213.0,False,338.81
+2706,27,MN,Minnesota,06,Congressional District 6,R,Tom Emmer,155836,260095,565,416496,-0.2507,0.2464,155836.0,52129.5,False,6434.68
+2707,27,MN,Minnesota,07,Congressional District 7,R,Michelle Fischbach,114979,275098,433,390510,-0.4105,0.238,114979.0,80059.5,False,80391.69
+2708,27,MN,Minnesota,08,Congressional District 8,R,Pete Stauber,176724,244498,384,421606,-0.1609,0.2538,176724.0,33887.0,False,80910.32
+2801,28,MS,Mississippi,01,Congressional District 1,R,Trent Kelly,96697,223589,0,320286,-0.3962,0.3981,96697.0,63446.0,False,25749.77
+2802,28,MS,Mississippi,02,Congressional District 2,D,Bennie G. Thompson,177885,108956,0,286841,0.2403,0.1413,34464.5,108956.0,False,46609.52
+2803,28,MS,Mississippi,03,Congressional District 3,R,Michael Guest,0,265159,0,265159,-1.0,0.2765,0.0,0.0,False,30360.94
+2804,28,MS,Mississippi,04,Congressional District 4,R,Mike Ezell,75771,215095,0,290866,-0.479,0.3651,75771.0,69662.0,False,18813.89
+2901,29,MO,Missouri,01,Congressional District 1,D,Wesley Bell,233312,56453,17500,307265,0.6104,0.3436,88429.5,56453.0,False,642.19
+2902,29,MO,Missouri,02,Congressional District 2,R,Ann Wagner,182056,233444,12892,428392,-0.1237,0.3255,182056.0,25694.0,False,4638.24
+2903,29,MO,Missouri,03,Congressional District 3,R,Bob Onder,138532,240620,13311,392463,-0.2693,0.171,138532.0,51044.0,False,19644.52
+2904,29,MO,Missouri,04,Congressional District 4,R,Mark Alford,96568,259886,9242,365696,-0.4582,0.3205,96568.0,81659.0,False,37179.63
+2905,29,MO,Missouri,05,Congressional District 5,D,Emanuel Cleaver,199900,120957,11072,331929,0.246,0.4182,39471.5,120957.0,False,1093.78
+2906,29,MO,Missouri,06,Congressional District 6,R,Sam Graves,100999,265210,8977,375186,-0.4484,0.3143,100999.0,82105.5,False,52459.15
+2907,29,MO,Missouri,07,Congressional District 7,R,Eric Burlison,96655,263231,7982,367868,-0.4629,0.5414,96655.0,83288.0,False,14958.52
+2908,29,MO,Missouri,08,Congressional District 8,R,Jason Smith,77649,271249,7166,356064,-0.5549,0.2817,77649.0,96800.0,False,47436.36
+3001,30,MT,Montana,01,Congressional District 1,R,Ryan K. Zinke,143783,168529,9954,322266,-0.0792,0.2385,143783.0,12373.0,False,104033.84
+3002,30,MT,Montana,02,Congressional District 2,R,Troy Downing,93713,181832,0,275545,-0.3198,0.5481,93713.0,44059.5,False,272939.56
+3101,31,NE,Nebraska,01,Congressional District 1,R,Mike Flood,124498,187559,0,312057,-0.2021,0.2599,124498.0,31530.5,False,15494.09
+3102,31,NE,Nebraska,02,Congressional District 2,R,Don Bacon,154369,160198,0,314567,-0.0185,0.4394,154369.0,2914.5,False,3157.1
+3103,31,NE,Nebraska,03,Congressional District 3,R,Adrian Smith,59287,243481,0,302768,-0.6084,0.3148,59287.0,92097.0,False,180298.76
+3201,32,NV,Nevada,01,Congressional District 1,D,Dina Titus,167885,143650,11364,322899,0.0778,0.4621,12117.5,143650.0,False,2589.03
+3202,32,NV,Nevada,02,Congressional District 2,R,Mark E. Amodei,0,219919,179665,399584,-1.0,0.5889,0.0,0.0,False,168518.85
+3203,32,NV,Nevada,03,Congressional District 3,D,Susie Lee,191304,181084,0,372388,0.0274,0.2655,5110.0,181084.0,False,5192.5
+3204,32,NV,Nevada,04,Congressional District 4,D,Steven Horsford,174926,148061,9219,332206,0.0832,0.5155,13432.5,148061.0,False,108236.67
+3301,33,NH,New Hampshire,01,Congressional District 1,D,Chris Pappas,218577,185936,12049,416562,0.0807,0.1775,16320.5,185936.0,False,5551.99
+3302,33,NH,New Hampshire,02,Congressional District 2,D,Maggie Goodlander,211641,187810,14973,414424,0.0597,0.1846,11915.5,187810.0,False,17638.22
+3401,34,NJ,New Jersey,01,Congressional District 1,D,Donald Norcross,208808,144390,7862,361060,0.1824,0.4345,32209.0,144390.0,False,953.23
+3402,34,NJ,New Jersey,02,Congressional District 2,R,Jefferson Van Drew,153117,215946,2557,371620,-0.1702,0.2402,153117.0,31414.5,False,5165.22
+3403,34,NJ,New Jersey,03,Congressional District 3,D,Herb Conaway,202034,169454,7996,379484,0.0877,0.2753,16290.0,169454.0,False,2799.19
+3404,34,NJ,New Jersey,04,Congressional District 4,R,Christopher H. Smith,124803,265652,3773,394228,-0.3607,0.3296,124803.0,70424.5,False,1686.73
+3405,34,NJ,New Jersey,05,Congressional District 5,D,Josh Gottheimer,208359,165287,8243,381889,0.1153,0.2676,21536.0,165287.0,False,1682.06
+3406,34,NJ,New Jersey,06,Congressional District 6,D,"Frank Pallone, Jr.",170275,122519,10887,303681,0.1631,0.1152,23878.0,122519.0,False,496.7
+3407,34,NJ,New Jersey,07,Congressional District 7,R,"Thomas H. Kean, Jr.",200025,223331,8042,431398,-0.0551,0.2296,200025.0,11653.0,False,3490.31
+3408,34,NJ,New Jersey,08,Congressional District 8,D,Robert Menendez,116434,68152,12179,196765,0.2616,0.1248,24141.0,68152.0,False,131.12
+3409,34,NJ,New Jersey,09,Congressional District 9,D,Nellie Pou,130514,117939,8560,257013,0.0506,0.198,6287.5,117939.0,False,286.82
+3410,34,NJ,New Jersey,10,Congressional District 10,D,LaMonica McIver,182020,54405,8152,244577,0.5398,0.1495,63807.5,54405.0,False,200.83
+3411,34,NJ,New Jersey,11,Congressional District 11,D,Mikie Sherrill,222583,164556,6612,393751,0.1499,0.2734,29013.5,164556.0,False,1021.72
+3412,34,NJ,New Jersey,12,Congressional District 12,D,Bonnie Watson Coleman,196871,117222,7567,321660,0.2536,0.2077,39824.5,117222.0,False,1135.3
+3501,35,NM,New Mexico,01,Congressional District 1,D,Melanie A. Stansbury,193203,149546,0,342749,0.1274,0.317,21828.5,149546.0,False,45506.33
+3502,35,NM,New Mexico,02,Congressional District 2,D,Gabe Vasquez,138177,127145,0,265322,0.0416,0.311,5516.0,127145.0,False,133193.13
+3503,35,NM,New Mexico,03,Congressional District 3,D,Teresa Leger Fernandez,162342,126085,0,288427,0.1257,0.2761,18128.5,126085.0,False,135499.06
+3601,36,NY,New York,01,Congressional District 1,R,Nick LaLota,183540,226285,275,410100,-0.1043,0.1386,183540.0,21372.5,False,1718.38
+3602,36,NY,New York,02,Congressional District 2,R,Andrew R. Garbarino,136371,202597,189,339157,-0.1954,0.4638,136371.0,33113.0,False,617.94
+3603,36,NY,New York,03,Congressional District 3,D,Thomas R. Suozzi,187651,174693,780,363124,0.0358,0.2819,6479.0,174693.0,False,499.44
+3604,36,NY,New York,04,Congressional District 4,D,Laura A. Gillen,191760,183157,601,375518,0.0229,0.6562,4301.5,183157.0,False,295.4
+3605,36,NY,New York,05,Congressional District 5,D,Gregory W. Meeks,168425,56689,6622,231736,0.4964,0.2847,55868.0,56689.0,False,121.99
+3606,36,NY,New York,06,Congressional District 6,D,Grace Meng,120205,74559,3926,198690,0.2344,0.3208,22823.0,74559.0,False,66.83
+3607,36,NY,New York,07,Congressional District 7,D,Nydia M. Velázquez,172795,48435,549,221779,0.5621,0.3112,62180.0,48435.0,False,56.84
+3608,36,NY,New York,08,Congressional District 8,D,Hakeem S. Jeffries,168036,54863,905,223804,0.5077,0.2781,56586.5,54863.0,False,69.1
+3609,36,NY,New York,09,Congressional District 9,D,Yvette D. Clarke,173207,60064,2501,235772,0.485,0.4313,56571.5,60064.0,False,39.38
+3610,36,NY,New York,10,Congressional District 10,D,Daniel S. Goldman,206206,37555,10795,254556,0.6919,0.3775,84325.5,37555.0,False,39.71
+3611,36,NY,New York,11,Congressional District 11,R,Nicole Malliotakis,93586,167099,1043,261728,-0.282,0.3593,93586.0,36756.5,False,166.35
+3612,36,NY,New York,12,Congressional District 12,D,Jerrold Nadler,260165,62989,866,324020,0.6102,0.5523,98588.0,62989.0,False,24.78
+3613,36,NY,New York,13,Congressional District 13,D,Adriano Espaillat,181800,35822,1351,218973,0.6708,0.3148,72989.0,35822.0,False,28.51
+3614,36,NY,New York,14,Congressional District 14,D,Alexandria Ocasio-Cortez,132714,59078,759,192551,0.3839,0.265,36818.0,59078.0,False,75.97
+3615,36,NY,New York,15,Congressional District 15,D,Ritchie Torres,130392,36010,4693,171095,0.5672,0.2671,47191.0,36010.0,False,48.17
+3616,36,NY,New York,16,Congressional District 16,D,George S. Latimer,217668,86408,1003,305079,0.4317,0.4733,65630.0,86408.0,False,321.27
+3617,36,NY,New York,17,Congressional District 17,R,Michael Lawler,173899,197845,7764,379508,-0.0644,0.4753,173899.0,11973.0,False,2135.92
+3618,36,NY,New York,18,Congressional District 18,D,Patrick Ryan,207106,155129,274,362509,0.1435,0.2863,25988.5,155129.0,False,4824.8
+3619,36,NY,New York,19,Congressional District 19,D,Josh Riley,192647,184290,406,377343,0.0222,0.2062,4178.5,184290.0,False,21303.64
+3620,36,NY,New York,20,Congressional District 20,D,Paul Tonko,221997,141151,297,363445,0.2226,0.34,40423.0,141151.0,False,3538.01
+3621,36,NY,New York,21,Congressional District 21,R,Elise M. Stefanik,132447,215996,197,348640,-0.2398,0.3741,132447.0,41774.5,False,42187.94
+3622,36,NY,New York,22,Congressional District 22,D,John W. Mannion,194450,161939,403,356792,0.0912,0.4302,16255.5,161939.0,False,6272.69
+3623,36,NY,New York,23,Congressional District 23,R,Nicholas A. Langworthy,128397,246969,228,375594,-0.3159,0.2306,128397.0,59286.0,False,16726.78
+3624,36,NY,New York,24,Congressional District 24,R,Claudia Tenney,123317,235867,223,359407,-0.3133,0.1391,123317.0,56275.0,False,18359.31
+3625,36,NY,New York,25,Congressional District 25,D,Joseph D. Morelle,219175,141195,263,360633,0.2164,0.5357,38990.0,141195.0,False,1832.89
+3626,36,NY,New York,26,Congressional District 26,D,Timothy M. Kennedy,209131,111772,401,321304,0.3034,0.4834,48679.5,111772.0,False,677.11
+3701,37,NC,North Carolina,01,Congressional District 1,D,Donald G. Davis,186341,180034,9949,376324,0.0172,0.1422,3153.5,180034.0,False,21605.9
+3702,37,NC,North Carolina,02,Congressional District 2,D,Deborah K. Ross,268662,128164,8691,405517,0.3541,0.3452,70249.0,128164.0,False,1059.28
+3703,37,NC,North Carolina,03,Congressional District 3,R,Gregory F. Murphy,0,248276,72565,320841,-1.0,0.0676,0.0,0.0,False,17741.59
+3704,37,NC,North Carolina,04,Congressional District 4,D,Valerie P. Foushee,308064,112084,8632,428780,0.4665,0.2832,97990.0,112084.0,False,2726.99
+3705,37,NC,North Carolina,05,Congressional District 5,R,Virginia Foxx,162390,238304,0,400694,-0.1895,0.2567,162390.0,37957.0,False,10880.63
+3706,37,NC,North Carolina,06,Congressional District 6,R,Addison McDowell,0,233303,104017,337320,-1.0,0.3271,0.0,0.0,False,4278.7
+3707,37,NC,North Carolina,07,Congressional District 7,R,David Rouzer,179512,254022,0,433534,-0.1719,0.3435,179512.0,37255.0,False,12540.17
+3708,37,NC,North Carolina,08,Congressional District 8,R,Mark Harris,161709,238640,0,400349,-0.1922,0.3166,161709.0,38465.5,False,9647.75
+3709,37,NC,North Carolina,09,Congressional District 9,R,Richard Hudson,140852,210042,22183,373077,-0.1972,0.1983,140852.0,34595.0,False,8427.95
+3710,37,NC,North Carolina,10,Congressional District 10,R,Pat Harrigan,155383,233814,17498,406695,-0.2015,0.2948,155383.0,39215.5,False,4848.3
+3711,37,NC,North Carolina,11,Congressional District 11,R,Chuck Edwards,186977,245546,0,432523,-0.1354,0.3169,186977.0,29284.5,False,16168.4
+3712,37,NC,North Carolina,12,Congressional District 12,D,Alma S. Adams,259627,91128,0,350755,0.4804,0.3263,84249.5,91128.0,False,707.96
+3713,37,NC,North Carolina,13,Congressional District 13,R,Brad Knott,171835,243655,0,415490,-0.1729,0.1688,171835.0,35910.0,False,9624.17
+3714,37,NC,North Carolina,14,Congressional District 14,R,Tim Moore,168269,232987,0,401256,-0.1613,0.1858,168269.0,32359.0,False,5678.18
+3800,38,ND,North Dakota,00,Congressional District (at Large),R,Julie Fedorchak,109231,249101,1455,359787,-0.3903,0.6829,109231.0,69935.0,False,178694.32
+3901,39,OH,Ohio,01,Congressional District 1,D,Greg Landsman,213916,177993,0,391909,0.0917,0.2827,17961.5,177993.0,False,1557.59
+3902,39,OH,Ohio,02,Congressional District 2,R,David J. Taylor,96401,268211,4,364616,-0.4712,0.321,96401.0,85905.0,False,19123.06
+3903,39,OH,Ohio,03,Congressional District 3,D,Joyce Beatty,242632,100355,0,342987,0.4148,0.5933,71138.5,100355.0,False,564.1
+3904,39,OH,Ohio,04,Congressional District 4,R,Jim Jordan,125905,273297,0,399202,-0.3692,0.3213,125905.0,73696.0,False,12638.89
+3905,39,OH,Ohio,05,Congressional District 5,R,Robert E. Latta,123024,255633,0,378657,-0.3502,0.2164,123024.0,66304.5,False,14318.02
+3906,39,OH,Ohio,06,Congressional District 6,R,Michael A. Rulli,122515,245860,0,368375,-0.3348,0.2427,122515.0,61672.5,False,12377.95
+3907,39,OH,Ohio,07,Congressional District 7,R,Max L. Miller,144613,204494,51264,400371,-0.1715,0.2537,144613.0,29940.5,False,3420.81
+3908,39,OH,Ohio,08,Congressional District 8,R,Warren Davidson,140625,237503,0,378128,-0.2562,0.3273,140625.0,48439.0,False,4642.98
+3909,39,OH,Ohio,09,Congressional District 9,D,Marcy Kaptur,181098,178716,15381,375195,0.0066,0.1947,1191.0,178716.0,False,6704.3
+3910,39,OH,Ohio,10,Congressional District 10,R,Michael R. Turner,145420,213695,11631,370746,-0.1901,0.4844,145420.0,34137.5,False,2565.33
+3911,39,OH,Ohio,11,Congressional District 11,D,Shontel M. Brown,236883,59394,6136,302413,0.5991,0.3048,88744.5,59394.0,False,558.38
+3912,39,OH,Ohio,12,Congressional District 12,R,Troy Balderson,119738,260450,0,380188,-0.3701,0.3314,119738.0,70356.0,False,14454.22
+3913,39,OH,Ohio,13,Congressional District 13,D,Emilia Strong Sykes,197466,188924,0,386390,0.0221,0.3385,4271.0,188924.0,False,1610.47
+3914,39,OH,Ohio,14,Congressional District 14,R,David P. Joyce,140431,243427,0,383858,-0.2683,0.6398,140431.0,51498.0,False,6300.55
+3915,39,OH,Ohio,15,Congressional District 15,R,Mike Carey,151411,196338,0,347749,-0.1292,0.1689,151411.0,22463.5,False,4987.47
+4001,40,OK,Oklahoma,01,Congressional District 1,R,Kevin Hern,107903,188832,15766,312501,-0.2727,0.3684,107903.0,40464.5,False,2793.65
+4002,40,OK,Oklahoma,02,Congressional District 2,R,Josh Brecheen,68841,238123,14061,321025,-0.5515,0.3241,68841.0,84641.0,False,56022.95
+4003,40,OK,Oklahoma,03,Congressional District 3,R,Frank D. Lucas,0,0,0,0,-1.0,0.2434,0.0,0.0,True,84467.53
+4004,40,OK,Oklahoma,04,Congressional District 4,R,Tom Cole,86641,199962,19870,306473,-0.3954,0.282,86641.0,56660.5,False,25210.18
+4005,40,OK,Oklahoma,05,Congressional District 5,R,Stephanie I. Bice,134471,207636,0,342107,-0.2139,0.3694,134471.0,36582.5,False,9170.31
+4101,41,OR,Oregon,01,Congressional District 1,D,Suzanne Bonamici,241556,98908,11527,351991,0.419,0.3875,71324.0,98908.0,False,8681.58
+4102,41,OR,Oregon,02,Congressional District 2,R,Cliff Bentz,115337,224601,11551,351489,-0.3214,0.4601,115337.0,54632.0,False,186890.52
+4103,41,OR,Oregon,03,Congressional District 3,D,Maxine E. Dexter,226405,84344,23620,334369,0.4572,0.3868,71030.5,84344.0,False,3590.26
+4104,41,OR,Oregon,04,Congressional District 4,D,Val T. Hoyle,195862,166430,16473,378765,0.0812,0.272,14716.0,166430.0,False,30077.72
+4105,41,OR,Oregon,05,Congressional District 5,D,Janelle S. Bynum,191365,180420,29508,401293,0.0294,0.2602,5472.5,180420.0,False,14482.23
+4106,41,OR,Oregon,06,Congressional District 6,D,Andrea Salinas,180869,157634,562,339065,0.0686,0.4378,11617.5,157634.0,False,4908.11
+4201,42,PA,Pennsylvania,01,Congressional District 1,R,Brian K. Fitzpatrick,202042,261390,0,463432,-0.1281,0.423,202042.0,29674.0,False,1811.85
+4202,42,PA,Pennsylvania,02,Congressional District 2,D,Brendan F. Boyle,193691,77355,0,271046,0.4292,0.4745,58168.0,77355.0,False,165.81
+4203,42,PA,Pennsylvania,03,Congressional District 3,D,Dwight Evans,340223,0,0,340223,1.0,0.3681,0.0,0.0,False,137.44
+4204,42,PA,Pennsylvania,04,Congressional District 4,D,Madeleine Dean,269066,186457,0,455523,0.1813,0.2017,41304.5,186457.0,False,1880.03
+4205,42,PA,Pennsylvania,05,Congressional District 5,D,Mary Gay Scanlon,267754,142355,0,410109,0.3058,0.3144,62699.5,142355.0,False,593.63
+4206,42,PA,Pennsylvania,06,Congressional District 6,D,Chrissy Houlahan,235625,183638,0,419263,0.124,0.3681,25993.5,183638.0,False,2395.76
+4207,42,PA,Pennsylvania,07,Congressional District 7,R,Ryan E. Mackenzie,199626,203688,0,403314,-0.0101,0.4609,199626.0,2031.0,False,3024.4
+4208,42,PA,Pennsylvania,08,Congressional District 8,R,"Rob Bresnahan, Jr.",189411,195663,0,385074,-0.0162,0.312,189411.0,3126.0,False,7172.61
+4209,42,PA,Pennsylvania,09,Congressional District 9,R,Daniel Meuser,115523,276212,0,391735,-0.4102,0.3007,115523.0,80344.5,False,15729.69
+4210,42,PA,Pennsylvania,10,Congressional District 10,R,Scott Perry,200434,205567,0,406001,-0.0126,0.3295,200434.0,2566.5,False,3249.79
+4211,42,PA,Pennsylvania,11,Congressional District 11,R,Lloyd Smucker,149641,253672,0,403313,-0.2579,0.4536,149641.0,52015.5,False,3888.18
+4212,42,PA,Pennsylvania,12,Congressional District 12,D,Summer L. Lee,234802,181426,0,416228,0.1282,0.2469,26688.0,181426.0,False,1102.51
+4213,42,PA,Pennsylvania,13,Congressional District 13,R,John Joyce,104823,301460,0,406283,-0.484,0.4185,104823.0,98318.5,False,16478.49
+4214,42,PA,Pennsylvania,14,Congressional District 14,R,Guy Reschenthaler,134755,268380,0,403135,-0.3315,0.326,134755.0,66812.5,False,12366.5
+4215,42,PA,Pennsylvania,15,Congressional District 15,R,Glenn Thompson,111408,279027,0,390435,-0.4293,0.4512,111408.0,83809.5,False,33623.68
+4216,42,PA,Pennsylvania,16,Congressional District 16,R,Mike Kelly,146709,256923,0,403632,-0.2731,0.4143,146709.0,55107.0,False,9947.9
+4217,42,PA,Pennsylvania,17,Congressional District 17,D,Christopher R. Deluzio,242838,207900,0,450738,0.0775,0.3126,17469.0,207900.0,False,2313.23
+4401,44,RI,Rhode Island,01,Congressional District 1,D,Gabe Amo,139352,70742,11024,221118,0.3266,0.0919,34305.0,70742.0,False,693.81
+4402,44,RI,Rhode Island,02,Congressional District 2,D,Seth Magaziner,153439,109381,660,263480,0.1676,0.3449,22029.0,109381.0,False,1983.96
+4501,45,SC,South Carolina,01,Congressional District 1,R,Nancy Mace,162582,227502,693,390777,-0.1664,0.1335,162582.0,32460.0,False,6705.86
+4502,45,SC,South Carolina,02,Congressional District 2,R,Joe Wilson,142985,211514,786,355285,-0.1933,0.215,142985.0,34264.5,False,8062.76
+4503,45,SC,South Carolina,03,Congressional District 3,R,Sheri Biggs,87735,248451,10527,346713,-0.4781,0.4461,87735.0,80358.0,False,14591.76
+4504,45,SC,South Carolina,04,Congressional District 4,R,William R. Timmons IV,128976,206916,10522,346414,-0.232,0.3263,128976.0,38970.0,False,3195.4
+4505,45,SC,South Carolina,05,Congressional District 5,R,Ralph Norman,130592,228260,557,359409,-0.2722,0.2945,130592.0,48834.0,False,13365.62
+4506,45,SC,South Carolina,06,Congressional District 6,D,James E. Clyburn,182056,112360,11561,305977,0.2367,0.1096,34848.0,112360.0,False,17938.45
+4507,45,SC,South Carolina,07,Congressional District 7,R,Russell Fry,129522,240326,481,370329,-0.2996,0.3672,129522.0,55402.0,False,14005.81
+4600,46,SD,South Dakota,00,Congressional District (at Large),R,Dusty Johnson,117818,303630,0,421448,-0.4409,0.5896,117818.0,92906.0,False,196341.67
+4701,47,TN,Tennessee,01,Congressional District 1,R,Diana Harshbarger,64021,257825,8353,330199,-0.6022,0.3141,64021.0,96902.0,False,11277.53
+4702,47,TN,Tennessee,02,Congressional District 2,R,Tim Burchett,111316,250782,0,362098,-0.3852,0.2208,111316.0,69733.0,False,6672.13
+4703,47,TN,Tennessee,03,Congressional District 3,R,Charles J. “Chuck” Fleischmann,102841,236519,10968,350328,-0.3939,0.2017,102841.0,66839.0,False,10246.81
+4704,47,TN,Tennessee,04,Congressional District 4,R,Scott DesJarlais,83832,219133,10290,313255,-0.4466,0.2426,83832.0,67650.5,False,16765.63
+4705,47,TN,Tennessee,05,Congressional District 5,R,Andrew Ogles,142387,205075,13252,360714,-0.1804,0.1704,142387.0,31344.0,False,5332.9
+4706,47,TN,Tennessee,06,Congressional District 6,R,John W. Rose,106144,225543,0,331687,-0.36,0.298,106144.0,59699.5,False,15330.32
+4707,47,TN,Tennessee,07,Congressional District 7,R,Mark E. Green,122764,191992,7900,322656,-0.2199,0.3147,122764.0,34614.0,False,15258.45
+4708,47,TN,Tennessee,08,Congressional District 8,R,David Kustoff,85043,240411,6861,332315,-0.4774,0.3368,85043.0,77684.0,False,23896.29
+4709,47,TN,Tennessee,09,Congressional District 9,D,Steve Cohen,159522,57411,6770,223703,0.4707,0.145,51055.5,57411.0,False,1990.48
+4801,48,TX,Texas,01,Congressional District 1,R,Nathaniel Moran,0,258523,0,258523,-1.0,0.236,0.0,0.0,False,24513.29
+4802,48,TX,Texas,02,Congressional District 2,R,Dan Crenshaw,112252,214631,0,326883,-0.3132,0.2574,112252.0,51189.5,False,1627.83
+4803,48,TX,Texas,03,Congressional District 3,R,Keith Self,142953,237794,0,380747,-0.2491,0.3671,142953.0,47420.5,False,3718.5
+4804,48,TX,Texas,04,Congressional District 4,R,Pat Fallon,111696,241603,0,353299,-0.3677,0.1009,111696.0,64953.5,False,13472.66
+4805,48,TX,Texas,05,Congressional District 5,R,Lance Gooden,107712,192185,0,299897,-0.2817,0.2147,107712.0,42236.5,False,9316.51
+4806,48,TX,Texas,06,Congressional District 6,R,Jake Ellzey,98319,188119,0,286438,-0.3135,0.1989,98319.0,44900.0,False,15173.49
+4807,48,TX,Texas,07,Congressional District 7,D,Lizzie Fletcher,149820,94651,0,244471,0.2257,0.1019,27584.5,94651.0,False,338.55
+4808,48,TX,Texas,08,Congressional District 8,R,Morgan Luttrell,108754,233423,0,342177,-0.3643,0.2545,108754.0,62334.5,False,7376.88
+4809,48,TX,Texas,09,Congressional District 9,D,Al Green,184141,0,0,184141,1.0,0.1876,0.0,0.0,False,563.45
+4810,48,TX,Texas,10,Congressional District 10,R,Michael T. McCaul,118280,221229,8309,347818,-0.3032,0.216,118280.0,51474.5,False,19859.38
+4811,48,TX,Texas,11,Congressional District 11,R,August Pfluger,0,211975,0,211975,-1.0,0.3113,0.0,0.0,False,49742.61
+4812,48,TX,Texas,12,Congressional District 12,R,Craig Goldman,124154,215564,0,339718,-0.2691,0.2311,124154.0,45705.0,False,2498.62
+4813,48,TX,Texas,13,Congressional District 13,R,Ronny Jackson,0,240622,0,240622,-1.0,0.2989,0.0,0.0,False,90920.42
+4814,48,TX,Texas,14,Congressional District 14,R,"Randy K. Weber, Sr.",95875,210320,0,306195,-0.3738,0.1245,95875.0,57222.5,False,6347.56
+4815,48,TX,Texas,15,Congressional District 15,R,Monica De La Cruz,95965,127804,0,223769,-0.1423,0.1305,95965.0,15919.5,False,16136.81
+4816,48,TX,Texas,16,Congressional District 16,D,Veronica Escobar,131391,89281,156,220828,0.1908,0.2575,21055.0,89281.0,False,817.1
+4817,48,TX,Texas,17,Congressional District 17,R,Pete Sessions,97941,193101,0,291042,-0.327,0.1902,97941.0,47580.0,False,27032.09
+4818,48,TX,Texas,18,Congressional District 18,D,Sylvester Turner,151834,66810,76,218720,0.3889,0.0805,42512.0,66810.0,False,597.66
+4819,48,TX,Texas,19,Congressional District 19,R,Jodey C. Arrington,0,214950,51425,266375,-1.0,0.5357,0.0,0.0,False,78138.89
+4820,48,TX,Texas,20,Congressional District 20,D,Joaquin Castro,157890,0,0,157890,1.0,0.1465,0.0,0.0,False,464.9
+4821,48,TX,Texas,21,Congressional District 21,R,Chip Roy,153765,263744,8914,426423,-0.2634,0.3478,153765.0,54989.5,False,16309.95
+4822,48,TX,Texas,22,Congressional District 22,R,Troy E. Nehls,127604,209285,0,336889,-0.2425,0.1867,127604.0,40840.5,False,8175.31
+4823,48,TX,Texas,23,Congressional District 23,R,Tony Gonzales,109373,180720,0,290093,-0.2459,0.2382,109373.0,35673.5,False,152261.44
+4824,48,TX,Texas,24,Congressional District 24,R,Beth Van Duyne,149518,227108,0,376626,-0.206,0.1275,149518.0,38795.0,False,701.24
+4825,48,TX,Texas,25,Congressional District 25,R,Roger Williams,0,263042,1661,264703,-1.0,0.2817,0.0,0.0,False,23296.84
+4826,48,TX,Texas,26,Congressional District 26,R,Brandon Gill,138558,241096,8773,388427,-0.2701,0.1722,138558.0,51269.0,False,5091.24
+4827,48,TX,Texas,27,Congressional District 27,R,Michael Cloud,94596,183980,0,278576,-0.3209,0.1875,94596.0,44692.0,False,27008.56
+4828,48,TX,Texas,28,Congressional District 28,D,Henry Cuellar,125280,112018,0,237298,0.0559,0.2212,6631.0,112018.0,False,29415.25
+4829,48,TX,Texas,29,Congressional District 29,D,Sylvia R. Garcia,99379,52830,0,152209,0.3058,0.1089,23274.5,52830.0,False,532.58
+4830,48,TX,Texas,30,Congressional District 30,D,Jasmine Crockett,197650,0,35175,232825,1.0,0.2374,0.0,0.0,False,919.97
+4831,48,TX,Texas,31,Congressional District 31,R,John R. Carter,126470,229087,0,355557,-0.2886,0.2136,126470.0,51308.5,False,14537.36
+4832,48,TX,Texas,32,Congressional District 32,D,Julie Johnson,140536,85941,5987,232464,0.2411,0.0876,27297.5,85941.0,False,386.22
+4833,48,TX,Texas,33,Congressional District 33,D,Marc A. Veasey,114289,51864,0,166153,0.3757,0.0485,31212.5,51864.0,False,566.66
+4834,48,TX,Texas,34,Congressional District 34,D,Vicente Gonzalez,102780,97603,0,200383,0.0258,0.1193,2588.5,97603.0,False,10675.56
+4835,48,TX,Texas,35,Congressional District 35,D,Greg Casar,170509,82610,0,253119,0.3473,0.09,43949.5,82610.0,False,1348.7
+4836,48,TX,Texas,36,Congressional District 36,R,Brian Babin,91009,206009,0,297018,-0.3872,0.2788,91009.0,57500.0,False,15396.91
+4837,48,TX,Texas,37,Congressional District 37,D,Lloyd Doggett,252980,80366,7511,340857,0.5178,0.1891,86307.0,80366.0,False,578.85
+4838,48,TX,Texas,38,Congressional District 38,R,Wesley Hunt,127640,215030,94,342764,-0.255,0.1521,127640.0,43695.0,False,796.89
+4901,49,UT,Utah,01,Congressional District 1,R,Blake D. Moore,117319,230975,17601,365895,-0.3263,0.5048,117319.0,56828.0,False,26602.61
+4902,49,UT,Utah,02,Congressional District 2,R,Celeste Maloy,121114,205234,27490,353838,-0.2578,0.4045,121114.0,42060.0,False,101574.85
+4903,49,UT,Utah,03,Congressional District 3,R,Mike Kennedy,122780,242496,0,365276,-0.3277,0.2922,122780.0,59858.0,False,74372.07
+4904,49,UT,Utah,04,Congressional District 4,R,Burgess Owens,109838,230627,23203,363668,-0.3548,0.3198,109838.0,60394.5,False,11372.35
+5000,50,VT,Vermont,00,Congressional District (at Large),D,Becca Balint,218398,0,154487,372885,1.0,0.4117,0.0,0.0,False,23872.59
+5101,51,VA,Virginia,01,Congressional District 1,R,Robert J. Wittman,208445,269657,804,478906,-0.128,0.1215,208445.0,30606.0,False,7871.28
+5102,51,VA,Virginia,02,Congressional District 2,R,Jennifer A. Kiggans,191666,207368,9668,408702,-0.0394,0.1412,191666.0,7851.0,False,5570.62
+5103,51,VA,Virginia,03,Congressional District 3,D,Robert C. “Bobby” Scott,219926,93801,670,314397,0.402,0.1932,63062.5,93801.0,False,653.64
+5104,51,VA,Virginia,04,Congressional District 4,D,Jennifer L. McClellan,252885,121814,809,375508,0.3498,0.3457,65535.5,121814.0,False,8876.91
+5105,51,VA,Virginia,05,Congressional District 5,R,John J. McGuire III,184229,249564,2046,435839,-0.1506,0.4607,184229.0,32667.5,False,24511.93
+5106,51,VA,Virginia,06,Congressional District 6,R,Ben Cline,141612,256933,8490,407035,-0.2894,0.2393,141612.0,57660.5,False,16225.23
+5107,51,VA,Virginia,07,Congressional District 7,D,Eugene S. Vindman,203336,192847,1116,397299,0.0265,0.2762,5244.5,192847.0,False,7054.54
+5108,51,VA,Virginia,08,Congressional District 8,D,"Donald S. Beyer, Jr.",274593,94676,14646,383915,0.4872,0.356,89958.5,94676.0,False,381.28
+5109,51,VA,Virginia,09,Congressional District 9,R,H. Morgan Griffith,109570,290645,748,400963,-0.4524,0.2157,109570.0,90537.5,False,26082.6
+5110,51,VA,Virginia,10,Congressional District 10,D,Suhas Subramanyam,215131,196343,1538,413012,0.0457,0.3383,9394.0,196343.0,False,4378.36
+5111,51,VA,Virginia,11,Congressional District 11,D,Gerald E. Connolly,273529,134802,1855,410186,0.3397,0.3137,69363.5,134802.0,False,649.96
+5301,53,WA,Washington,01,Congressional District 1,D,Suzan K. DelBene,227213,132538,907,360658,0.2632,0.2129,47337.5,132538.0,False,860.12
+5302,53,WA,Washington,02,Congressional District 2,D,Rick Larsen,263750,148167,1303,413220,0.2806,0.089,57791.5,148167.0,False,11406.54
+5303,53,WA,Washington,03,Congressional District 3,D,Marie Gluesenkamp Perez,215177,199054,1673,415904,0.0389,0.3313,8061.5,199054.0,False,18931.5
+5304,53,WA,Washington,04,Congressional District 4,R,Dan Newhouse,0,289652,5400,295052,-1.0,0.2444,0.0,0.0,False,46323.19
+5305,53,WA,Washington,05,Congressional District 5,R,Michael Baumgartner,156074,240619,593,397286,-0.2131,0.5107,156074.0,42272.5,False,48463.59
+5306,53,WA,Washington,06,Congressional District 6,D,Emily Randall,239687,182182,753,422622,0.1363,0.1554,28752.5,182182.0,False,18017.54
+5307,53,WA,Washington,07,Congressional District 7,D,Pramila Jayapal,352286,66220,1313,419819,0.6835,0.1628,143033.0,66220.0,False,355.88
+5308,53,WA,Washington,08,Congressional District 8,D,Kim Schrier,224607,190675,995,416277,0.0817,0.3199,16966.0,190675.0,False,25453.76
+5309,53,WA,Washington,09,Congressional District 9,D,Adam Smith,273381,0,5917,279298,1.0,0.2782,0.0,0.0,False,473.03
+5310,53,WA,Washington,10,Congressional District 10,D,Marilyn Strickland,203732,143492,820,348044,0.1735,0.2319,30120.0,143492.0,False,1833.65
+5401,54,WV,West Virginia,01,Congressional District 1,R,Carol D. Miller,90038,228491,25790,344319,-0.4347,0.2976,90038.0,69226.5,False,37140.79
+5402,54,WV,West Virginia,02,Congressional District 2,R,Riley Moore,110775,268190,0,378965,-0.4154,0.1457,110775.0,78707.5,False,25125.73
+5501,55,WI,Wisconsin,01,Congressional District 1,R,Bryan Steil,172402,212515,8576,393493,-0.1042,0.33,172402.0,20056.5,False,3972.78
+5502,55,WI,Wisconsin,02,Congressional District 2,D,Mark Pocan,320317,136357,583,457257,0.4028,0.4546,91980.0,136357.0,False,11139.29
+5503,55,WI,Wisconsin,03,Congressional District 3,R,Derrick Van Orden,200808,212064,309,413181,-0.0273,0.184,200808.0,5628.0,False,29079.72
+5504,55,WI,Wisconsin,04,Congressional District 4,D,Gwen Moore,249938,74921,9423,334282,0.5387,0.3972,87508.5,74921.0,False,362.53
+5505,55,WI,Wisconsin,05,Congressional District 5,R,Scott Fitzgerald,165653,300521,508,466682,-0.2893,0.4282,165653.0,67434.0,False,5551.64
+5506,55,WI,Wisconsin,06,Congressional District 6,R,Glenn Grothman,159042,251889,418,411349,-0.2259,0.2761,159042.0,46423.5,False,13029.2
+5507,55,WI,Wisconsin,07,Congressional District 7,R,Thomas P. Tiffany,156524,273553,307,430384,-0.2721,0.2226,156524.0,58514.5,False,59856.02
+5508,55,WI,Wisconsin,08,Congressional District 8,R,Tony Wied,178666,240040,272,418978,-0.1466,0.2006,178666.0,30687.0,False,17303.37
+5600,56,WY,Wyoming,00,Congressional District (at Large),R,Harriet M. Hageman,60778,184680,25665,271123,-0.5048,0.7721,60778.0,61951.0,False,251458.19
