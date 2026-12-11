@@ -2,7 +2,7 @@
 
 An interactive visualization explaining how congressional district boundaries shape representation in the U.S. House of Representatives, comparing the 2022 (118th Congress) and 2024 (119th Congress) elections. Using official Federal Election Commission (FEC), U.S. House Clerk, and U.S. Census Bureau `.gov` datasets, the project breaks down wasted votes, Efficiency Gaps, seat-vote disproportionality, and Polsby-Popper compactness across all 435 voting districts—including the five states (AL, GA, LA, NY, NC) that redrew their maps between 2022 and 2024.
 
-Live demo: TODO: https://cmsc-471-group.github.io/Assignment-3/
+Live demo: https://cmsc-471-group.github.io/Assignment-3/
 
 ## Team
 

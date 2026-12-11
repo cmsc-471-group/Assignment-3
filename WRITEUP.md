@@ -1,11 +1,4 @@
-# Write-up template (export to PDF for Canvas)
-
-> This file is the checklist for the single PDF submitted on Canvas.
-> Fill it in, then export it to PDF. It can stay in the repo or be deleted.
-
-## Project title
-
-Congressional Gerrymandering Explorer (2022 vs. 2024 U.S. House)
+# Congressional Gerrymandering Explorer (2022 vs. 2024 U.S. House)
 
 ## Team
 
@@ -14,7 +7,7 @@ Congressional Gerrymandering Explorer (2022 vs. 2024 U.S. House)
 
 **Canvas Group:** 8
 
-## Visualization problem (1–2 paragraphs)
+## Visualization problem
 
 So the problem we wanted to look at is that the share of votes a party gets in a state
 doesn't always match the share of House seats it wins, because the people drawing the
@@ -77,7 +70,24 @@ geoid,state_abbr,district,winner_party,winner_name,dem_votes,rep_votes,other_vot
 
 (See `README.md` for the full details.)
 
+## What's new in our approach
+
+Most gerrymandering graphics show one election's map, or judge districts by how odd they
+look. We tried to do something different and put two elections next to each other on the
+same 435 districts. That way the reader can see what changed when only the lines changed.
+The Compare Side-by-Side mode and the animated "2024 After Redraw" step make that change
+visible, and the side-by-side tooltips let you check any district in both years.
+
+This setup led to a finding we didn't expect. 11 of the 20 seats that flipped were in the
+five redrawn states, but those redraws mostly cancelled out nationally (29 D / 38 R became
+32 D / 35 R). We also tested the "weird shapes mean gerrymandering" idea instead of just
+assuming it. Our Compactness vs. Margin scatter plot shows almost no relationship between a
+district's Polsby-Popper score and how lopsided its race was (correlation about 0 in both
+years). The plot also points out the coastline problem, where districts with jagged coasts
+or islands score as "irregular" even though nobody drew them that way. So our tool steers
+readers toward seat-vote and Efficiency Gap numbers instead of district shapes.
+
 ## Links
 
-- **Live demo:** TODO: https://cmsc-471-group.github.io/Assignment-3/ (check once Pages is enabled)
+- **Live demo:** https://cmsc-471-group.github.io/Assignment-3/
 - **Code repo:** https://github.com/cmsc-471-group/Assignment-3
