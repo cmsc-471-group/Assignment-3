@@ -26,7 +26,27 @@ body {
   line-height: 1.6;
 }
 
-h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; }
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); margin-bottom: 0.25rem; }
+h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin-top: 0; }
+
+.prose p,
+.prose li { font-size: 1.05rem; }
+.prose li + li { margin-top: 0.6rem; }
+
+code {
+  font-size: 0.88em;
+  background: #f1f5f9;
+  padding: 0.05em 0.3em;
+  border-radius: 4px;
+}
+
+a { color: var(--accent); }
 
 /* ---------- Layout ---------- */
 
@@ -97,12 +117,18 @@ footer {
 
 .story-steps {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 0.75rem;
   margin-bottom: 0.9rem;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 900px) {
+  .story-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
   .story-steps {
     grid-template-columns: 1fr;
   }
@@ -412,15 +438,48 @@ select {
 
 .legend {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.5rem 1rem;
   margin-top: 0.75rem;
   font-size: 0.85rem;
   color: var(--muted);
 }
 
+.legend-title {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.legend-swatch.outline {
+  background: #ffffff;
+  border: 2px solid;
+}
+
+.legend-break {
+  width: 1px;
+  height: 1.1rem;
+  background: var(--border);
+}
+
 .legend-bar {
-  width: 220px;
+  display: inline-block;
+  width: 200px;
+  max-width: 40vw;
   height: 12px;
   border-radius: 3px;
   border: 1px solid var(--border);
@@ -480,3 +539,33 @@ select {
 
 footer { border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
 footer h2 { font-size: 1rem; color: var(--text); }
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 600px) {
+  .hero,
+  .prose,
+  footer,
+  .viz-section { padding: 1.25rem 0.85rem; }
+
+  .subtitle { font-size: 1.05rem; }
+
+  .controls { gap: 0.75rem; }
+  .control-group { width: 100%; }
+  .control-group select { width: 100%; }
+
+  .btn-group { display: flex; width: 100%; }
+  .year-btn { flex: 1; padding: 0.55rem 0.4rem; font-size: 0.8rem; }
+
+  .zoom-btn { padding: 0.5rem 0.7rem; }
+
+  .legend { font-size: 0.8rem; }
+  .legend-break { display: none; }
+
+  .story-caption { flex-direction: column; align-items: stretch; }
+  .story-nav { justify-content: space-between; }
+
+  .annotation { font-size: 0.9rem; }
+  .tooltip { max-width: calc(100vw - 1.5rem); font-size: 0.78rem; }
+  .tooltip-compare-grid { grid-template-columns: 1fr; }
+}

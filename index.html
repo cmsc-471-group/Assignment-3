@@ -110,10 +110,17 @@
             <small>Actual seats won vs. proportional popular vote</small>
           </span>
         </button>
+        <button type="button" class="story-step" data-step="compact">
+          <span class="step-num">4</span>
+          <span class="step-text">
+            <strong>Compactness vs. Margin</strong>
+            <small>Do oddly shaped districts have lopsided races?</small>
+          </span>
+        </button>
       </div>
       <div id="chart-2" class="chart"></div>
       <div id="chart2-note" class="annotation story-caption" style="margin-top:0.75rem;">
-        <p>Step 1: Before court-ordered redraws, the 5 states held 28 Democratic and 39 Republican seats.</p>
+        <p>Step 1: Before court-ordered redraws, the 5 states held 29 Democratic and 38 Republican seats.</p>
         <div class="story-nav">
           <button type="button" id="story-prev" class="story-nav-btn" disabled>&larr; Prev</button>
           <button type="button" id="story-next" class="story-nav-btn">Next Step &rarr;</button>
@@ -123,7 +130,36 @@
 
     <section id="conclusion" class="prose">
       <h2>Key Takeaways</h2>
-      <p>TODO: Summarize key findings from the 2022 vs. 2024 comparison.</p>
+      <p>
+        So nationally, not much changed between the two elections. Democrats got about 48.5% of the two-party House
+        vote both times, and the chamber went from 213 D / 222 R in 2022 to 215 D / 220 R in 2024. Twenty seats
+        flipped, and 11 of those were in the five states that redrew their maps, which is a lot for 67 out of 435
+        districts.
+      </p>
+      <p>
+        The redrawn states moved in opposite directions. Alabama and Louisiana each gained a second Democratic seat
+        after the courts made them add another majority-Black district, and New York went from 15 to 19 Democratic
+        seats. North Carolina went the other way, its Democratic vote share only dropped from about 48% to 45%, but
+        its seats went from an even 7-7 split to 4 D / 10 R, so its Efficiency Gap swung from slightly pro-D (+3.9%)
+        to strongly pro-R (+15%). Georgia stayed at 5 D / 9 R even though two seats traded parties. Put together, the
+        five states went from 29 D / 38 R to 32 D / 35 R, so the redraws mostly cancelled each other out at the
+        national level.
+      </p>
+      <p>
+        The Seat vs. Vote Gap chart also shows that big gaps are not only in the redrawn states. In 2024 Wisconsin
+        and Arizona had pro-R Efficiency Gaps over 20%, while Connecticut, Oregon and Illinois had pro-D gaps of 20%
+        or more. In small states a single close race can swing the number a lot, so we would read those as warning
+        signs rather than proof of gerrymandering.
+      </p>
+      <p>
+        Compactness was the weakest signal. A district's Polsby-Popper score has almost no relationship with how
+        lopsided its race was (the correlation is about 0 in both years). The score also has a coastline problem,
+        since it compares area to perimeter, so districts with jagged coasts, bays or islands look "irregular" even
+        when nobody drew them that way. That's why Alaska, Louisiana's Gulf districts, MA-09 on Cape Cod and MI-01
+        on the Great Lakes sit at the very bottom of the list. Our honest take is that the seat and vote numbers tell
+        you much more about gerrymandering than district shapes do, and a weird-looking map on its own shouldn't be
+        enough to call something unfair.
+      </p>
     </section>
 
     <section id="ai-usage" class="prose">
@@ -143,8 +179,14 @@
           against the raw <code>.gov</code> files.
         </li>
         <li>
-          <strong>Mihail Gjoni:</strong> TODO &mdash; list any AI tools used and which files/tasks they assisted with
-          (or state none if not used).
+          <strong>Mihail Gjoni (Claude Code):</strong> Used to pull Tong's changes from GitHub; to compute summary
+          numbers from <code>data/processed/</code> (seat counts, flipped seats, Efficiency Gaps, and the
+          compactness vs. margin correlation) that the Key Takeaways are based on; to draft the Key Takeaways in
+          <code>index.html</code> and the problem/dataset sections of <code>WRITEUP.md</code>; and to polish
+          <code>css/style.css</code> (typography, legend, small-screen layout) and the map legend in
+          <code>js/main.js</code>; and to build the Step 4 Compactness vs. Margin scatter plot in
+          <code>js/chart.js</code>. It also caught a wrong seat count in the Step 1 caption (28 D / 39 R instead of
+          29 D / 38 R). We checked the numbers against the processed CSVs and tested the page in the browser.
         </li>
       </ul>
     </section>

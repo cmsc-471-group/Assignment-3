@@ -10,7 +10,7 @@ const state = {
   selectedState: "ALL",
   metric: "margin_pct",
   highlightRedrawn: false,
-  c2Step: "baseline", // "baseline" | "trails" | "seatgap"
+  c2Step: "baseline", // "baseline" | "trails" | "seatgap" | "compact"
   geo: {},
   lookup2022: new Map(),
   lookup2024: new Map(),
@@ -62,20 +62,38 @@ function populateStateDropdown(stateRows) {
 
 function updateLegend() {
   const legend = d3.select("#legend");
+  const swatch = (color, label, outline = false) =>
+    `<span class="legend-item"><span class="legend-swatch${outline ? " outline" : ""}" style="${
+      outline ? `border-color:${color}` : `background:${color}`
+    }"></span>${label}</span>`;
+
+  let html;
   if (state.metric === "polsby_popper") {
-    legend.html(`
-      <span>Less compact (0.00)</span>
-      <div class="legend-bar" style="background: linear-gradient(to right, #ffffd9, #41b6c4, #081d58);"></div>
-      <span>More compact (0.60+)</span>
-    `);
+    html = `
+      <span class="legend-title">Compactness</span>
+      <span class="legend-item">
+        <span>0.00 (irregular)</span>
+        <span class="legend-bar" style="background: linear-gradient(to right, #ffffd9, #41b6c4, #081d58);"></span>
+        <span>0.60+ (compact)</span>
+      </span>`;
   } else {
-    legend.html(`
-      <span style="display:inline-flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;background:#b91c1c;display:inline-block;border-radius:2px;"></span>Safe R (&gt;15%)</span>
-      <span style="display:inline-flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;background:#f87171;display:inline-block;border-radius:2px;"></span>Lean R (0&ndash;15%)</span>
-      <span style="display:inline-flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;background:#60a5fa;display:inline-block;border-radius:2px;"></span>Lean D (0&ndash;15%)</span>
-      <span style="display:inline-flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;background:#1d4ed8;display:inline-block;border-radius:2px;"></span>Safe D (&gt;15%)</span>
-    `);
+    html = `
+      <span class="legend-title">Winner &amp; margin</span>
+      ${swatch("#b91c1c", "Safe R (&gt;15 pts)")}
+      ${swatch("#f87171", "Lean R (&le;15 pts)")}
+      ${swatch("#60a5fa", "Lean D (&le;15 pts)")}
+      ${swatch("#1d4ed8", "Safe D (&gt;15 pts)")}`;
   }
+
+  const extras = [];
+  if (state.mode === "compare") {
+    extras.push(swatch("#e5e7eb", "Same party both years"));
+    extras.push(swatch("#111827", "Seat flipped", true));
+  }
+  if (state.highlightRedrawn) extras.push(swatch("#d97706", "Redrawn state", true));
+  if (extras.length) html += `<span class="legend-break"></span>${extras.join("")}`;
+
+  legend.html(html);
 }
 
 function formatEg(st) {
@@ -197,7 +215,7 @@ function setupControls() {
     }
   });
 
-  const STORY_ORDER = ["baseline", "trails", "seatgap"];
+  const STORY_ORDER = ["baseline", "trails", "seatgap", "compact"];
   const setStoryStep = (step) => {
     state.c2Step = step;
     d3.selectAll(".story-step").classed("active", false);
@@ -246,15 +264,19 @@ function renderChart2() {
   const note = d3.select("#chart2-note p");
   if (state.c2Step === "baseline") {
     note.text(
-      "Step 1 (2022 Baseline): Before court-ordered redraws, these 5 states held 28 Democratic and 39 Republican seats."
+      "Step 1 (2022 Baseline): Before court-ordered redraws, these 5 states held 29 Democratic and 38 Republican seats."
     );
   } else if (state.c2Step === "trails") {
     note.text(
       "Step 2 (2024 Shift Trails): Trails trace how districts shifted from their 2022 hollow ring to their 2024 position. Notice NC's 3 flipped seats moving right while AL-02, LA-06, and NY seats crossed left."
     );
-  } else {
+  } else if (state.c2Step === "seatgap") {
     note.text(
       "Step 3 (Seat vs. Vote Gap): Points above the 45° diagonal show a pro-Democratic seat bonus; points below show a pro-Republican bonus. Arrows trace how the 5 redrawn states moved from 2022 (hollow dot) to 2024 (solid dot) against all other multi-seat states."
+    );
+  } else {
+    note.text(
+      "Step 4 (Compactness vs. Margin): Each dot is a 2024 district. If odd shapes meant gerrymandering, the least compact districts on the left would cluster at lopsided margins, but they don't (the correlation is about 0). Many of the lowest scores, like AK-AL, LA-01, MA-09 and MI-01, come from jagged coastlines and islands, which Polsby-Popper punishes no matter who drew the lines."
     );
   }
 }

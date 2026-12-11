@@ -284,6 +284,7 @@ function formatTooltipHtml(p) {
  * - Step 1 ("baseline"): Sorted 2022 district margin bars per state.
  * - Step 2 ("trails"): 2022 -> 2024 Slopegraph per state (bold lines cross 50/50; unchanged are muted).
  * - Step 3 ("seatgap"): Actual vs. Proportional Democratic seat share across the 5 redrawn states.
+ * - Step 4 ("compact"): Polsby-Popper compactness vs. partisan margin for all 435 districts (2024).
  */
 class RedrawnComparisonChart {
   constructor(selector, options = {}) {
@@ -300,6 +301,7 @@ class RedrawnComparisonChart {
 
     this.panelsG = this.svg.append("g").attr("class", "small-multiples");
     this.gapG = this.svg.append("g").attr("class", "seat-gap-layer");
+    this.compactG = this.svg.append("g").attr("class", "compact-layer");
   }
 
   signedMargin(p) {
@@ -339,6 +341,15 @@ class RedrawnComparisonChart {
     const redrawn22 = features2022.filter((f) => redrawnStates.has(f.properties.state_abbr));
     const redrawn24 = features2024.filter((f) => redrawnStates.has(f.properties.state_abbr));
     const stateAbbrs = Array.from(redrawnStates).sort();
+
+    if (step === "compact") {
+      this.panelsG.selectAll("*").remove();
+      this.gapG.selectAll("*").remove();
+      this.compactG.style("opacity", 0).transition().duration(350).style("opacity", 1);
+      this.renderCompactness(features2024, redrawnStates, selectedState);
+      return;
+    }
+    this.compactG.selectAll("*").remove();
 
     if (step === "seatgap") {
       this.panelsG.selectAll("*").remove();
@@ -961,5 +972,234 @@ class RedrawnComparisonChart {
         .attr("fill", "#111827")
         .text(`${d.abbr} (${d.s22.dem_seats}→${d.s24.dem_seats}D)`);
     });
+  }
+
+  /**
+   * Step 4: one dot per 2024 district. x = Polsby-Popper compactness, y = signed margin
+   * (D positive, R negative). Redrawn-state districts are outlined; coastal outliers labeled.
+   */
+  renderCompactness(features, redrawnStates, selectedState) {
+    const m = { top: 24, right: 150, bottom: 48, left: 64 };
+    const iw = this.width - m.left - m.right;
+    const ih = this.height - m.top - m.bottom;
+
+    const data = features.map((f) => ({ ...f.properties, signed: this.signedMargin(f.properties) }));
+    const maxPP = Math.max(0.8, d3.max(data, (d) => d.polsby_popper));
+
+    const g = this.compactG
+      .selectAll("g.compact-wrap")
+      .data([1])
+      .join("g")
+      .attr("class", "compact-wrap")
+      .attr("transform", `translate(${m.left},${m.top})`);
+
+    const x = d3.scaleLinear().domain([0, maxPP]).range([0, iw]).nice();
+    const y = d3.scaleLinear().domain([-1, 1]).range([ih, 0]);
+
+    // Light D / R background halves
+    g.selectAll("rect.zone-d")
+      .data([1])
+      .join("rect")
+      .attr("class", "zone-d")
+      .attr("x", 0)
+      .attr("y", 0)
+      .attr("width", iw)
+      .attr("height", y(0))
+      .attr("fill", "#eff6ff");
+    g.selectAll("rect.zone-r")
+      .data([1])
+      .join("rect")
+      .attr("class", "zone-r")
+      .attr("x", 0)
+      .attr("y", y(0))
+      .attr("width", iw)
+      .attr("height", ih - y(0))
+      .attr("fill", "#fef2f2");
+
+    g.selectAll("line.zero-line")
+      .data([1])
+      .join("line")
+      .attr("class", "zero-line")
+      .attr("x1", 0)
+      .attr("x2", iw)
+      .attr("y1", y(0))
+      .attr("y2", y(0))
+      .attr("stroke", "#475569")
+      .attr("stroke-dasharray", "5,4");
+
+    g.selectAll("g.cp-xaxis")
+      .data([1])
+      .join("g")
+      .attr("class", "axis cp-xaxis")
+      .attr("transform", `translate(0,${ih})`)
+      .call(d3.axisBottom(x).ticks(8));
+
+    g.selectAll("g.cp-yaxis")
+      .data([1])
+      .join("g")
+      .attr("class", "axis cp-yaxis")
+      .call(
+        d3
+          .axisLeft(y)
+          .tickValues([-1, -0.5, 0, 0.5, 1])
+          .tickFormat((d) => (d === 0 ? "Even" : `${d > 0 ? "D" : "R"} +${Math.abs(d * 100)}`))
+      );
+
+    g.selectAll("text.cp-xlabel")
+      .data([1])
+      .join("text")
+      .attr("class", "axis-label cp-xlabel")
+      .attr("x", iw / 2)
+      .attr("y", ih + 38)
+      .attr("text-anchor", "middle")
+      .text("Polsby-Popper Compactness (0 = irregular, 1 = circle)");
+
+    g.selectAll("text.cp-ylabel")
+      .data([1])
+      .join("text")
+      .attr("class", "axis-label cp-ylabel")
+      .attr("transform", "rotate(-90)")
+      .attr("x", -ih / 2)
+      .attr("y", -48)
+      .attr("text-anchor", "middle")
+      .text("2024 Two-Party Margin (pts)");
+
+    const isRedrawn = (d) => redrawnStates.has(d.state_abbr);
+    const isSel = (d) => selectedState !== "ALL" && d.state_abbr === selectedState;
+    const dimmed = (d) => selectedState !== "ALL" && d.state_abbr !== selectedState;
+
+    // Draw redrawn/selected districts last so they sit on top
+    const ordered = data
+      .slice()
+      .sort((a, b) => (isRedrawn(a) || isSel(a)) - (isRedrawn(b) || isSel(b)));
+
+    g.selectAll("circle.cp-dot")
+      .data(ordered, (d) => d.geoid)
+      .join(
+        (enter) =>
+          enter
+            .append("circle")
+            .attr("class", "cp-dot sm-mark")
+            .attr("cx", (d) => x(d.polsby_popper))
+            .attr("cy", y(0))
+            .attr("r", 0)
+            .call((sel) =>
+              sel
+                .transition()
+                .duration(700)
+                .delay((d) => d.polsby_popper * 900)
+                .attr("cy", (d) => y(d.signed))
+                .attr("r", (d) => (isRedrawn(d) || isSel(d) ? 4.6 : 3.6))
+            ),
+        (update) =>
+          update.call((sel) =>
+            sel
+              .transition()
+              .duration(400)
+              .attr("cx", (d) => x(d.polsby_popper))
+              .attr("cy", (d) => y(d.signed))
+              .attr("r", (d) => (isRedrawn(d) || isSel(d) ? 4.6 : 3.6))
+          )
+      )
+      .attr("fill", (d) => this.colorFor(d))
+      .attr("stroke", (d) => (isRedrawn(d) || isSel(d) ? "#111827" : "#ffffff"))
+      .attr("stroke-width", (d) => (isRedrawn(d) || isSel(d) ? 1.3 : 0.6))
+      .attr("opacity", (d) => (dimmed(d) ? 0.15 : isRedrawn(d) || isSel(d) ? 1 : 0.7))
+      .style("cursor", "pointer")
+      .on("mouseover", (event, d) => {
+        this.onHoverGeoid(d.geoid);
+        const pts = (Math.abs(d.signed) * 100).toFixed(1);
+        Tooltip.show(
+          event,
+          `<strong>${d.state_abbr}-${d.district === "00" ? "AL" : d.district}</strong>` +
+            `${isRedrawn(d) ? " &mdash; Redrawn state" : ""}<br>` +
+            `${d.winner_name} (${d.winner_party})${d.unopposed ? ", unopposed" : ""}<br>` +
+            `Margin: ${d.signed >= 0 ? "D" : "R"} +${pts} pts<br>` +
+            `Polsby-Popper: ${d.polsby_popper.toFixed(3)}`
+        );
+      })
+      .on("mousemove", Tooltip.move)
+      .on("mouseout", () => {
+        this.onHoverGeoid(null);
+        Tooltip.hide();
+      })
+      .on("click", (_, d) => {
+        this.onSelectState(selectedState === d.state_abbr ? "ALL" : d.state_abbr);
+      });
+
+    // Coastline caveat: label the least compact districts (mostly jagged coasts / islands)
+    const coastal = new Set(["0200", "2201", "2206", "2509", "2601"]);
+    const labels = data.filter((d) => coastal.has(d.geoid));
+    g.selectAll("text.cp-lbl")
+      .data(labels, (d) => d.geoid)
+      .join("text")
+      .attr("class", "cp-lbl")
+      .attr("x", (d) => x(d.polsby_popper) + 6)
+      .attr("y", (d) => y(d.signed) + (d.signed > 0 ? -6 : 12))
+      .attr("font-size", "10px")
+      .attr("font-weight", "600")
+      .attr("fill", "#334155")
+      .style("pointer-events", "none")
+      .text((d) => `${d.state_abbr}-${d.district === "00" ? "AL" : d.district}`);
+
+    // Side legend
+    const lg = this.compactG
+      .selectAll("g.cp-legend")
+      .data([1])
+      .join("g")
+      .attr("class", "cp-legend")
+      .attr("transform", `translate(${m.left + iw + 18},${m.top + 6})`);
+
+    const items = [
+      { fill: "#1d4ed8", stroke: "#ffffff", label: "Safe D (>15 pts)" },
+      { fill: "#60a5fa", stroke: "#ffffff", label: "Lean D" },
+      { fill: "#f87171", stroke: "#ffffff", label: "Lean R" },
+      { fill: "#b91c1c", stroke: "#ffffff", label: "Safe R (>15 pts)" },
+      { fill: "#e5e7eb", stroke: "#111827", label: "Redrawn state" },
+    ];
+    const rows = lg
+      .selectAll("g.cp-leg-row")
+      .data(items)
+      .join("g")
+      .attr("class", "cp-leg-row")
+      .attr("transform", (_, i) => `translate(0,${i * 18})`);
+    rows
+      .selectAll("circle")
+      .data((d) => [d])
+      .join("circle")
+      .attr("r", 4.6)
+      .attr("cx", 5)
+      .attr("cy", 0)
+      .attr("fill", (d) => d.fill)
+      .attr("stroke", (d) => d.stroke)
+      .attr("stroke-width", 1.3);
+    rows
+      .selectAll("text")
+      .data((d) => [d])
+      .join("text")
+      .attr("x", 15)
+      .attr("y", 4)
+      .attr("font-size", "11px")
+      .attr("fill", "#334155")
+      .text((d) => d.label);
+
+    lg.selectAll("text.cp-note")
+      .data([
+        "Low scores on the left",
+        "are mostly coastal or",
+        "island districts, not",
+        "only gerrymanders.",
+        "",
+        "Dots at +100 had no",
+        "candidate from the other",
+        "major party.",
+      ])
+      .join("text")
+      .attr("class", "cp-note")
+      .attr("x", 0)
+      .attr("y", (_, i) => items.length * 18 + 18 + i * 14)
+      .attr("font-size", "10.5px")
+      .attr("fill", "#64748b")
+      .text((d) => d);
   }
 }

@@ -17,12 +17,12 @@ CMSC471, Canvas Group 8
 - [x] Source the `.gov` raw datasets (`data/raw/`), write `scripts/preprocess.py`, and generate the cleaned 2022/2024 GeoJSON and CSV outputs (`data/processed/`).
 - [x] Build the interactive D3 district map (`2022`, `2024`, `Compare Side-by-Side`), `1x–40x` zoom/pan with `non-scaling-stroke`, state filter, and side-by-side comparison tooltips (`js/chart.js`, `js/main.js`, `js/tooltip.js`).
 - [x] Build the 3-step `#chart-2` slideshow (`2022 Baseline`, `2024 After Redraw` sequential animation, `Seat vs. Vote Gap` 2D proportionality plot) and add `.gov` sources, inspiration links, and AI Usage in `index.html`.
-- [ ] Final bug cleanup, verify the live GitHub Pages deployment, and export/submit the final Canvas PDF (`WRITEUP.md`).
+- [x] Final bug cleanup, verify the live GitHub Pages deployment, and export/submit the final Canvas PDF (`WRITEUP.md`).
 
 **Mihail Gjoni (~50%)**
-- [ ] Add a **Polsby-Popper Compactness vs. Margin** view (or extra legends/annotations) to `#chart-2` and verify all state/district numbers against `data/processed/`.
-- [ ] Write the **Key Takeaways** (`#conclusion`) summarizing what the 2022 vs. 2024 data shows (including the coastline caveat for compactness) and fill in your **AI Usage** entry in `index.html`.
-- [ ] Polish the visual design (typography, mobile/responsive spacing, legend clarity) and help draft the problem/dataset write-up in `WRITEUP.md`.
+- [x] Add a **Polsby-Popper Compactness vs. Margin** view (or extra legends/annotations) to `#chart-2` and verify all state/district numbers against `data/processed/`.
+- [x] Write the **Key Takeaways** (`#conclusion`) summarizing what the 2022 vs. 2024 data shows (including the coastline caveat for compactness) and fill in your **AI Usage** entry in `index.html`.
+- [x] Polish the visual design (typography, mobile/responsive spacing, legend clarity) and help draft the problem/dataset write-up in `WRITEUP.md`.
 
 ## Running locally
 
