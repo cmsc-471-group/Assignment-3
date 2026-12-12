@@ -87,8 +87,7 @@ function updateLegend() {
 
   const extras = [];
   if (state.mode === "compare") {
-    extras.push(swatch("#e5e7eb", "Same party both years"));
-    extras.push(swatch("#111827", "Seat flipped", true));
+    extras.push(swatch("#eab308", "Seat flipped", true));
   }
   if (state.highlightRedrawn) extras.push(swatch("#d97706", "Redrawn state", true));
   if (extras.length) html += `<span class="legend-break"></span>${extras.join("")}`;
@@ -104,9 +103,7 @@ function formatEg(st) {
   return "0.0%";
 }
 
-function updateAnnotation() {
-  const p = d3.select("#annotation p");
-
+function buildAnnotationHtml() {
   if (state.mode === "compare") {
     const features24 = state.geo[2024].features;
     const targetFeatures =
@@ -124,28 +121,26 @@ function updateAnnotation() {
     });
 
     if (state.selectedState === "ALL") {
-      p.html(
+      return (
         `<strong>Side-by-Side (2022 vs. 2024):</strong> Net +2 Democratic seats (213 D / 222 R &rarr; 215 D / 220 R), with ` +
-          `<strong>${rToD} R&rarr;D flips</strong> and <strong>${dToR} D&rarr;R flips</strong>. ` +
-          `Non-flipped districts are faded out so the ${state.flippedGeoids.size} flipped districts stand out. Click any district to zoom both maps to that state.`
+        `<strong>${rToD} R&rarr;D flips</strong> and <strong>${dToR} D&rarr;R flips</strong>. ` +
+        `The ${state.flippedGeoids.size} flipped districts are highlighted with bold outlines. Click any district to zoom both maps to that state.`
       );
-      return;
     }
 
     const st22 = state.statesByYear[2022].find((d) => d.state_abbr === state.selectedState);
     const st24 = state.statesByYear[2024].find((d) => d.state_abbr === state.selectedState);
-    if (!st22 || !st24) return;
+    if (!st22 || !st24) return "";
     const redrawnTag = REDRAWN_STATES.has(st24.state_abbr)
       ? " <em>(Redrawn between 2022 &amp; 2024)</em>"
       : "";
-    p.html(
+    return (
       `<strong>${st24.state_name} (2022 &rarr; 2024)${redrawnTag}:</strong> ` +
-        `Seats ${st22.dem_seats}D/${st22.rep_seats}R &rarr; ${st24.dem_seats}D/${st24.rep_seats}R ` +
-        `(${rToD} R&rarr;D, ${dToR} D&rarr;R) &middot; ` +
-        `Efficiency Gap: ${formatEg(st22)} &rarr; <strong>${formatEg(st24)}</strong> &middot; ` +
-        `Compactness: ${st22.mean_polsby_popper.toFixed(3)} &rarr; ${st24.mean_polsby_popper.toFixed(3)}.`
+      `Seats ${st22.dem_seats}D/${st22.rep_seats}R &rarr; ${st24.dem_seats}D/${st24.rep_seats}R ` +
+      `(${rToD} R&rarr;D, ${dToR} D&rarr;R) &middot; ` +
+      `Efficiency Gap: ${formatEg(st22)} &rarr; <strong>${formatEg(st24)}</strong> &middot; ` +
+      `Compactness: ${st22.mean_polsby_popper.toFixed(3)} &rarr; ${st24.mean_polsby_popper.toFixed(3)}.`
     );
-    return;
   }
 
   const year = +state.mode;
@@ -155,25 +150,33 @@ function updateAnnotation() {
     const demSeats = d3.sum(rows, (d) => d.dem_seats);
     const repSeats = d3.sum(rows, (d) => d.rep_seats);
     const avgPP = d3.mean(rows, (d) => d.mean_polsby_popper) || 0;
-    p.html(
+    return (
       `<strong>${year} National House Summary:</strong> ${demSeats} Democrats / ${repSeats} Republicans across 435 districts (mean Polsby-Popper: ${avgPP.toFixed(3)}). Click any district or choose a state above to zoom in.`
     );
-    return;
   }
 
   const st = rows.find((d) => d.state_abbr === state.selectedState);
-  if (!st) return;
+  if (!st) return "";
 
   const redrawnTag = REDRAWN_STATES.has(st.state_abbr)
     ? " &middot; <em>Redrawn between 2022 and 2024</em>"
     : "";
 
-  p.html(
+  return (
     `<strong>${st.state_name} (${year}):</strong> ${st.dem_seats} D / ${st.rep_seats} R seats ` +
-      `(Dem vote share: ${(st.dem_vote_share * 100).toFixed(1)}%, Dem seat share: ${(st.dem_seat_share * 100).toFixed(1)}%) &middot; ` +
-      `Efficiency Gap: <strong>${formatEg(st)}</strong> &middot; Mean compactness: ${st.mean_polsby_popper.toFixed(3)}${redrawnTag}. ` +
-      `Click the state again to zoom back out.`
+    `(Dem vote share: ${(st.dem_vote_share * 100).toFixed(1)}%, Dem seat share: ${(st.dem_seat_share * 100).toFixed(1)}%) &middot; ` +
+    `Efficiency Gap: <strong>${formatEg(st)}</strong> &middot; Mean compactness: ${st.mean_polsby_popper.toFixed(3)}${redrawnTag}. ` +
+    `Click the state again to zoom back out.`
   );
+}
+
+function updateAnnotation() {
+  let html = buildAnnotationHtml();
+  if (state.metric === "polsby_popper") {
+    html +=
+      `<br><strong>What is Polsby-Popper?</strong> Polsby-Popper (4&pi; &middot; Area / Perimeter&sup2;) scores how circular a district is from 0 (stretched/jagged) to 1 (a circle), though coastal districts naturally score lower because of shorelines. It lets you see if weirdly shaped districts actually had lopsided races or got cleaner after 2024.`;
+  }
+  d3.select("#annotation p").html(html);
 }
 
 function setupControls() {

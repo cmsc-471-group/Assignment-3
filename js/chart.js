@@ -52,10 +52,7 @@ class DistrictMap {
     this.compactColor = d3.scaleSequential(d3.interpolateYlGnBu).domain([0, 0.6]);
   }
 
-  fillFor(d, { metric, flippedGeoids }) {
-    if (flippedGeoids && !flippedGeoids.has(d.properties.geoid)) {
-      return "#e5e7eb";
-    }
+  fillFor(d, { metric }) {
     if (metric === "polsby_popper") {
       return this.compactColor(d.properties.polsby_popper);
     }
@@ -129,9 +126,6 @@ class DistrictMap {
     const targetOpacity = (d) => {
       if (highlightRedrawn && !redrawnStates.has(d.properties.state_abbr)) {
         return 0.18;
-      }
-      if (flippedGeoids && !flippedGeoids.has(d.properties.geoid)) {
-        return 0.55;
       }
       return 1;
     };
@@ -345,7 +339,7 @@ class RedrawnComparisonChart {
     if (step === "compact") {
       this.panelsG.selectAll("*").remove();
       this.gapG.selectAll("*").remove();
-      this.compactG.style("opacity", 0).transition().duration(350).style("opacity", 1);
+      this.compactG.style("opacity", 0).transition().duration(500).ease(d3.easeCubicOut).style("opacity", 1);
       this.renderCompactness(features2024, redrawnStates, selectedState);
       return;
     }
@@ -810,13 +804,11 @@ class RedrawnComparisonChart {
       )
       .style("cursor", "pointer")
       .on("mouseover", (event, d) => {
-        const eg = (d.efficiency_gap * 100).toFixed(1);
         Tooltip.show(
           event,
           `<strong>${d.state_name} (${d.state_abbr})</strong><br>` +
             `2024 Vote Share: ${(d.dem_vote_share * 100).toFixed(1)}% D<br>` +
-            `2024 Seat Share: ${(d.dem_seat_share * 100).toFixed(1)}% D (${d.dem_seats}D / ${d.rep_seats}R)<br>` +
-            `Efficiency Gap: ${+eg > 0 ? `D +${eg}%` : `R +${Math.abs(eg)}%`}`
+            `2024 Seat Share: ${(d.dem_seat_share * 100).toFixed(1)}% D (${d.dem_seats}D / ${d.rep_seats}R)`
         );
       })
       .on("mousemove", Tooltip.move)
@@ -862,13 +854,11 @@ class RedrawnComparisonChart {
         this.onSelectState(selectedState === d.abbr ? "ALL" : d.abbr);
       })
       .on("mouseover", (event, d) => {
-        const eg22 = (d.s22.efficiency_gap * 100).toFixed(1);
-        const eg24 = (d.s24.efficiency_gap * 100).toFixed(1);
         Tooltip.show(
           event,
           `<strong>${d.s24.state_name} (${d.abbr}) &mdash; Redrawn</strong><br>` +
-            `2022: ${(d.s22.dem_vote_share * 100).toFixed(1)}% vote &rarr; ${(d.s22.dem_seat_share * 100).toFixed(1)}% seats (${d.s22.dem_seats}D/${d.s22.rep_seats}R, EG ${eg22}%)<br>` +
-            `2024: ${(d.s24.dem_vote_share * 100).toFixed(1)}% vote &rarr; ${(d.s24.dem_seat_share * 100).toFixed(1)}% seats (${d.s24.dem_seats}D/${d.s24.rep_seats}R, EG ${eg24}%)`
+            `2022: ${(d.s22.dem_vote_share * 100).toFixed(1)}% vote &rarr; ${(d.s22.dem_seat_share * 100).toFixed(1)}% seats (${d.s22.dem_seats}D/${d.s22.rep_seats}R)<br>` +
+            `2024: ${(d.s24.dem_vote_share * 100).toFixed(1)}% vote &rarr; ${(d.s24.dem_seat_share * 100).toFixed(1)}% seats (${d.s24.dem_seats}D/${d.s24.rep_seats}R)`
         );
       })
       .on("mousemove", Tooltip.move)
@@ -996,6 +986,8 @@ class RedrawnComparisonChart {
     const x = d3.scaleLinear().domain([0, maxPP]).range([0, iw]).nice();
     const y = d3.scaleLinear().domain([-1, 1]).range([ih, 0]);
 
+    g.selectAll("rect.cp-bg, rect.coastal-zone, text.coastal-lbl, line.cp-reg, text.cp-reg-lbl").remove();
+
     // Light D / R background halves
     g.selectAll("rect.zone-d")
       .data([1])
@@ -1018,14 +1010,25 @@ class RedrawnComparisonChart {
 
     g.selectAll("line.zero-line")
       .data([1])
-      .join("line")
-      .attr("class", "zero-line")
-      .attr("x1", 0)
-      .attr("x2", iw)
-      .attr("y1", y(0))
-      .attr("y2", y(0))
-      .attr("stroke", "#475569")
-      .attr("stroke-dasharray", "5,4");
+      .join(
+        (enter) =>
+          enter
+            .append("line")
+            .attr("class", "zero-line")
+            .attr("x1", 0)
+            .attr("x2", 0)
+            .attr("y1", y(0))
+            .attr("y2", y(0))
+            .attr("stroke", "#475569")
+            .attr("stroke-dasharray", "5,4")
+            .call((sel) => sel.transition().duration(700).ease(d3.easeCubicOut).attr("x2", iw)),
+        (update) =>
+          update
+            .attr("x1", 0)
+            .attr("x2", iw)
+            .attr("y1", y(0))
+            .attr("y2", y(0))
+      );
 
     g.selectAll("g.cp-xaxis")
       .data([1])
@@ -1073,38 +1076,83 @@ class RedrawnComparisonChart {
       .slice()
       .sort((a, b) => (isRedrawn(a) || isSel(a)) - (isRedrawn(b) || isSel(b)));
 
+    const tDot = this.svg.transition().duration(800).ease(d3.easeCubicOut);
+
+    // Pulsing halos behind redrawn-state districts (fade in after dots land)
+    const redrawnDots = ordered.filter((d) => isRedrawn(d) && !dimmed(d));
+    g.selectAll("circle.cp-pulse-ring")
+      .data(redrawnDots, (d) => d.geoid)
+      .join(
+        (enter) =>
+          enter
+            .append("circle")
+            .attr("class", "cp-pulse-ring")
+            .attr("cx", (d) => x(d.polsby_popper))
+            .attr("cy", (d) => y(d.signed))
+            .attr("r", 6.2)
+            .attr("fill", "none")
+            .attr("stroke", (d) => (d.signed >= 0 ? "#1d4ed8" : "#b91c1c"))
+            .style("opacity", 0)
+            .call((sel) =>
+              sel
+                .transition()
+                .duration(350)
+                .delay((_, idx) => 1180 + idx * 10)
+                .style("opacity", 0.7)
+                .on("end", function () {
+                  d3.select(this).classed("cp-pulse", true);
+                })
+            ),
+        (update) =>
+          update
+            .attr("stroke", (d) => (d.signed >= 0 ? "#1d4ed8" : "#b91c1c"))
+            .classed("cp-pulse", true)
+            .call((sel) =>
+              sel.transition().duration(450).attr("cx", (d) => x(d.polsby_popper)).attr("cy", (d) => y(d.signed))
+            ),
+        (exit) => exit.remove()
+      );
+
     g.selectAll("circle.cp-dot")
       .data(ordered, (d) => d.geoid)
       .join(
         (enter) =>
           enter
             .append("circle")
-            .attr("class", "cp-dot sm-mark")
+            .attr("class", (d) =>
+              isRedrawn(d) ? "cp-dot sm-mark cp-redrawn" : "cp-dot sm-mark"
+            )
             .attr("cx", (d) => x(d.polsby_popper))
             .attr("cy", y(0))
             .attr("r", 0)
             .call((sel) =>
               sel
                 .transition()
-                .duration(700)
-                .delay((d) => d.polsby_popper * 900)
+                .duration(800)
+                .delay((d, idx) =>
+                  isRedrawn(d) ? 360 + (idx % 67) * 10 : d.polsby_popper * 550
+                )
+                .ease(d3.easeCubicOut)
                 .attr("cy", (d) => y(d.signed))
-                .attr("r", (d) => (isRedrawn(d) || isSel(d) ? 4.6 : 3.6))
+                .attr("r", (d) => (isRedrawn(d) || isSel(d) ? 6.2 : 3.5))
             ),
         (update) =>
-          update.call((sel) =>
-            sel
-              .transition()
-              .duration(400)
-              .attr("cx", (d) => x(d.polsby_popper))
-              .attr("cy", (d) => y(d.signed))
-              .attr("r", (d) => (isRedrawn(d) || isSel(d) ? 4.6 : 3.6))
-          )
+          update
+            .attr("class", (d) =>
+              isRedrawn(d) ? "cp-dot sm-mark cp-redrawn" : "cp-dot sm-mark"
+            )
+            .call((sel) =>
+              sel
+                .transition(tDot)
+                .attr("cx", (d) => x(d.polsby_popper))
+                .attr("cy", (d) => y(d.signed))
+                .attr("r", (d) => (isRedrawn(d) || isSel(d) ? 6.2 : 3.5))
+            )
       )
       .attr("fill", (d) => this.colorFor(d))
       .attr("stroke", (d) => (isRedrawn(d) || isSel(d) ? "#111827" : "#ffffff"))
-      .attr("stroke-width", (d) => (isRedrawn(d) || isSel(d) ? 1.3 : 0.6))
-      .attr("opacity", (d) => (dimmed(d) ? 0.15 : isRedrawn(d) || isSel(d) ? 1 : 0.7))
+      .attr("stroke-width", (d) => (isRedrawn(d) || isSel(d) ? 1.8 : 0.6))
+      .attr("opacity", (d) => (dimmed(d) ? 0.12 : isRedrawn(d) || isSel(d) ? 1 : 0.42))
       .style("cursor", "pointer")
       .on("mouseover", (event, d) => {
         this.onHoverGeoid(d.geoid);

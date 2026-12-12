@@ -9,22 +9,14 @@
 
 ## Visualization problem
 
-So the problem we wanted to look at is that the share of votes a party gets in a state
-doesn't always match the share of House seats it wins, because the people drawing the
-district lines can pack the other side's voters into a few districts or split them up
-across many. This is very hard to see from a normal results map, since every district
-just shows up as red or blue and you can't tell whether the lines themselves made the
-difference. Our visualization lets the reader compare all 435 districts from 2022 and
-2024 side by side, color them by margin or by shape, and then walk through what happened
-in the five states that redrew their maps between the two elections (AL, GA, LA, NY and
-NC), ending with a chart of each state's seat share against its vote share.
-
-The audience is regular voters and students who have heard the word gerrymandering but
-have never seen the numbers behind it. This matters because a handful of redrawn states
-can move several House seats without the national vote really changing, which is what we
-found, since 11 of the 20 seats that flipped were in those five states. We think people
-should be able to check for themselves whether their state's map is fair, instead of
-just going off how strange the district shapes look.
+Getting over half the votes in a state doesn't always give a party half the House seats.
+Whoever draws the district lines can pack the other side's voters into one or two safe
+seats, or split them across several close losses. A regular results map hides that
+completely because every district just shows up as red or blue. Here, you can put all
+435 districts from 2022 and 2024 side by side, zoom into urban areas, and check wasted
+votes or Efficiency Gaps directly (especially in AL, GA, LA, NY, and NC, where 11 of the
+20 seat flips occured after court redraws). Putting those seat/vote numbers next to the
+maps lets you see if a state's delegation actually matches how people voted.
 
 ## Dataset
 

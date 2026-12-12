@@ -141,6 +141,5 @@ geoid,state_fips,state_abbr,state_name,district,namelsad,winner_party,winner_nam
 ## Acknowledgements
 
 - D3.js v7 (https://d3js.org/)
-- FiveThirtyEight, *The Atlas of Redistricting* (https://projects.fivethirtyeight.com/redistricting-maps/)
 - The New York Times, *U.S. House Election Results & Shift Maps* (https://www.nytimes.com/interactive/2024/11/05/us/elections/results-house.html)
 - Princeton Gerrymandering Project, *Redistricting Report Card* (https://gerrymander.princeton.edu/)
